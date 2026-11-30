@@ -311,6 +311,14 @@
  ],
  "seances": [
   {
+   "date": "2026-11-29",
+   "type": "Z2 long",
+   "puissance": "Z2 + 8×10 s sprints",
+   "fc": "—",
+   "tss": null,
+   "note": "Réalisée — semaine S1 complète (4/4 séances)"
+  },
+  {
    "date": "2026-11-26",
    "type": "VO2 max",
    "puissance": "290 / 292 / 295 / 298 W",
