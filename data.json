@@ -321,6 +321,14 @@
  ],
  "seances": [
   {
+   "date": "2026-11-30",
+   "type": "Z2",
+   "puissance": "205 W",
+   "fc": "—",
+   "tss": 45,
+   "note": "Haut de la Z2, au-dessus de la cible 188-200 W — FC poignet non fiable pour vérifier LT1"
+  },
+  {
    "date": "2026-11-29",
    "type": "Z2 long",
    "puissance": "Z2 + 8×10 s sprints",
