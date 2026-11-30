@@ -324,9 +324,9 @@
    "date": "2026-11-30",
    "type": "Z2",
    "puissance": "205 W",
-   "fc": "—",
+   "fc": "133",
    "tss": 45,
-   "note": "Haut de la Z2, au-dessus de la cible 188-200 W — FC poignet non fiable pour vérifier LT1"
+   "note": "205 W à 133 bpm : -9 bpm vs 26 oct à même puissance. LT1 probablement remonté — à confirmer"
   },
   {
    "date": "2026-11-29",
