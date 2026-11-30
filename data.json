@@ -274,38 +274,48 @@
    ]
   },
   {
-   "jour": "Week-end",
-   "date": "2026-12-05",
-   "fin": "2026-12-06",
-   "seance": "Z2 long + durabilité",
-   "duree": "2 h",
-   "contenu": "Z2 + 2×10 min @245 W dans la dernière heure",
-   "objectif": "Tenir la puissance quand la fatigue s'installe.",
+   "jour": "Ven 4 déc",
+   "date": "2026-12-04",
+   "fin": "2026-12-04",
+   "seance": "Z2 + sweet spot",
+   "duree": "75 min",
+   "contenu": "Home-trainer : Z2 + 2×10 min @245 W en fin de séance",
+   "objectif": "Remplacer la sortie longue du week-end (indisponible) : garder le volume et le travail de durabilité.",
    "etapes": [
     [
-     "15 min",
+     "10 min",
      "Échauffement",
      "150 → 185 W"
     ],
     [
-     "60 min",
+     "40 min",
      "Z2",
-     "180-200 W"
+     "188-200 W · cadence 85-95"
     ],
     [
-     "2 × 10 min",
-     "Sweet spot",
-     "245 W, 5 min Z2 entre"
+     "10 min",
+     "Sweet spot 1",
+     "245 W"
     ],
     [
-     "20 min",
-     "Z2 + retour",
-     "Souple"
+     "5 min",
+     "Z2",
+     "185 W"
+    ],
+    [
+     "10 min",
+     "Sweet spot 2",
+     "245-250 W"
+    ],
+    [
+     "5 min",
+     "Retour au calme",
+     "130 W"
     ]
    ],
    "conseils": [
-    "60-80 g glucides/h dès la 1re heure.",
-    "Hydratation 500-750 ml/h."
+    "Si seulement 45-50 min dispo : 10 min échauffement + 30 min Z2 + 1×10 min @245 W.",
+    "Pas de séance le week-end : repos complet, ça ne coûte rien sur une semaine."
    ]
   }
  ],
