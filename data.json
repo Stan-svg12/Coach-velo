@@ -321,6 +321,14 @@
  ],
  "seances": [
   {
+   "date": "2026-12-01",
+   "type": "Over-Under",
+   "puissance": "2×12 min (1′@305 / 3′@255 W)",
+   "fc": "—",
+   "tss": 50,
+   "note": "2 blocs sur 3, pas en forme. Overs à 305 W durs, unders OK"
+  },
+  {
    "date": "2026-11-30",
    "type": "Z2",
    "puissance": "205 W",
@@ -465,5 +473,5 @@
    "note": "FTP 258 W"
   }
  ],
- "maj": "2026-11-30"
+ "maj": "2026-12-01"
 }
