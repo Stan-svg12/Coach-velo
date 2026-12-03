@@ -476,25 +476,72 @@
  "maj": "2026-12-01",
  "objectifs": [
   {
+   "id": "prov",
+   "date": "2027-06-19",
+   "heure": "08:00",
+   "nom": "La Provençale",
+   "sous": "Parcours de la Lure",
+   "lieu": "Manosque",
+   "stats": [
+    [
+     "~166",
+     "km"
+    ],
+    [
+     "~3 100",
+     "m D+"
+    ],
+    [
+     "Lure",
+     "sommet"
+    ]
+   ],
+   "prio": true,
+   "statut": "confirmé"
+  },
+  {
+   "id": "ftp",
    "date": "2027-01-14",
    "nom": "Test FTP",
+   "sous": "Viser 290 W · 3,58 W/kg",
    "lieu": "Home-trainer",
-   "detail": "Viser 290 W · 3,58 W/kg à 81 kg",
-   "confirme": true
+   "prio": false,
+   "statut": "confirmé"
   },
   {
+   "id": "t24",
    "date": "2027-06-12",
    "nom": "T24 Île de Ré",
-   "lieu": "Les Portes-en-Ré · relais à 4",
-   "detail": "Relais vélo sur 12 h, parcours plat : efforts répétés au seuil, de jour et de nuit",
-   "confirme": false
+   "sous": "Relais à 4 · plat",
+   "lieu": "Les Portes-en-Ré",
+   "prio": false,
+   "statut": "non validé"
+  }
+ ],
+ "phases": [
+  {
+   "nom": "Bloc hiver",
+   "debut": "2026-11-23",
+   "fin": "2027-01-17",
+   "detail": "FTP + VO2"
   },
   {
-   "date": "2027-06-26",
-   "nom": "La Provençale — parcours de la Lure",
-   "lieu": "Manosque",
-   "detail": "~166 km · ~3 100 m D+ · montée de la Lure",
-   "confirme": false
+   "nom": "Construction",
+   "debut": "2027-01-18",
+   "fin": "2027-05-02",
+   "detail": "FTP → 300 W, sorties longues 2h30 → 4h"
+  },
+  {
+   "nom": "Spécifique",
+   "debut": "2027-05-03",
+   "fin": "2027-06-06",
+   "detail": "Blocs longs en côte, sorties 5h D+"
+  },
+  {
+   "nom": "Affûtage",
+   "debut": "2027-06-07",
+   "fin": "2027-06-19",
+   "detail": "Volume -40 %, intensité gardée"
   }
  ]
 }

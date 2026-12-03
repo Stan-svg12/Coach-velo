@@ -152,7 +152,48 @@ html,body{background:#0b0d10}
 .cv-goal .gn{font-weight:600;font-size:15px}
 .cv-goal .gd{font-size:12px;color:var(--color-fg-muted)}
 .cv>#objectifs{order:2}
-</style><script>window.CV_BUILD='1796291084';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script></head><body><div id="dash-root">
+
+/* ===== Objectif prioritaire ===== */
+.cv>#provencale{order:1}.cv>#objectifs{order:2}
+.cv-race{position:relative;overflow:hidden;border-radius:6px;padding:18px 16px 16px;border:1px solid var(--accent);background:radial-gradient(120% 90% at 100% 0%,rgba(255,176,32,.18),transparent 60%),var(--color-panel);display:flex;flex-direction:column;gap:12px}
+.cv-race::after{content:"";position:absolute;right:-10px;bottom:52%;width:62%;height:70px;opacity:.12;background:var(--accent);clip-path:polygon(0 100%,18% 70%,30% 78%,48% 40%,60% 52%,78% 8%,86% 18%,100% 30%,100% 100%);pointer-events:none}
+.cv-race .rk{font-family:'Barlow Condensed',system-ui,sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.cv-race .rn{font-family:'Barlow Condensed',system-ui,sans-serif;font-weight:700;font-size:40px;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+.cv-race .rs{font-size:13px;color:var(--color-fg-muted);margin-top:4px}
+.cv-race .rc{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:6px}
+.cv-race .ru{background:rgba(0,0,0,.35);border:1px solid var(--color-border-line);border-radius:4px;padding:10px 6px 8px;display:flex;flex-direction:column;align-items:center}
+.cv-race .rv{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:700;font-size:34px;line-height:1;font-variant-numeric:tabular-nums}
+.cv-race .ru:first-child .rv{color:var(--accent);font-size:40px}
+.cv-race .rl{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--color-fg-muted);margin-top:4px}
+.cv-race .rw{font-size:13px;color:var(--color-fg)}
+.cv-race .rst{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cv-race .rst div{display:flex;flex-direction:column;border-left:2px solid var(--accent);padding-left:8px}
+.cv-race .rst b{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:16px}
+.cv-race .rst span{font-size:11px;color:var(--color-fg-muted);text-transform:uppercase;letter-spacing:.06em}
+.cv-race .rt{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.cv-race .rb{position:relative;height:14px;border-radius:7px;background:#0b0d10;overflow:visible}
+.cv-race .rseg{position:absolute;top:0;bottom:0;opacity:.35}
+.cv-race .rseg.cur{opacity:.9}
+.cv-race .p0{background:#4aa3ff}.cv-race .p1{background:#3ddc84}.cv-race .p2{background:#ffb020}.cv-race .p3{background:#ff5a4e}
+.cv-race .rseg:first-child{border-radius:7px 0 0 7px}.cv-race .rseg:nth-child(4){border-radius:0 7px 7px 0}
+.cv-race .rdone{position:absolute;left:0;top:0;bottom:0;border-radius:7px 0 0 7px;background:repeating-linear-gradient(135deg,rgba(255,255,255,.22) 0 4px,transparent 4px 8px)}
+.cv-race .rnow{position:absolute;top:-5px;width:3px;height:24px;margin-left:-1px;background:#fff;border-radius:2px;box-shadow:0 0 0 2px #0b0d10}
+.cv-race .rms{position:absolute;top:3px;width:8px;height:8px;margin-left:-4px;background:#fff;transform:rotate(45deg)}
+.cv-race .rms.off{background:transparent;border:1.5px dashed var(--color-fg-muted)}
+.cv-race .rlg{display:flex;flex-direction:column;gap:4px}
+.cv-race .rli{display:grid;grid-template-columns:10px auto 1fr;gap:8px;align-items:baseline;font-size:12px;color:var(--color-fg-muted)}
+.cv-race .rli i{width:10px;height:10px;border-radius:2px;opacity:.5;align-self:center}
+.cv-race .rli b{font-family:'Barlow Condensed',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--color-fg);font-size:13px}
+.cv-race .rli.cur i{opacity:1}.cv-race .rli.cur b{color:var(--accent)}
+.cv-race .rpg{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;color:var(--color-fg-muted)}
+.cv-goals{display:flex;flex-direction:column;gap:8px}
+.cv-goal{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:4px;padding:10px 14px;display:grid;grid-template-columns:72px 1fr auto;gap:10px;align-items:center}
+.cv-goal .gj{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:700;font-size:18px;color:var(--accent)}
+.cv-goal .gn{font-weight:600;font-size:14px}.cv-goal .gd{font-size:12px;color:var(--color-fg-muted)}
+.cv-goal.is-off{opacity:.55;border-style:dashed}.cv-goal.is-off .gj{color:var(--color-fg-muted)}
+.cv-goal .gs{font-size:10px;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--color-fg-muted);border-radius:999px;padding:2px 8px;color:var(--color-fg-muted);white-space:nowrap}
+@media (prefers-reduced-motion:no-preference){.cv-race .rnow{animation:cvpulse 2s ease-in-out infinite}@keyframes cvpulse{50%{box-shadow:0 0 0 2px #0b0d10,0 0 10px 2px rgba(255,255,255,.6)}}}
+</style><script>window.CV_BUILD='1796291278';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script></head><body><div id="dash-root">
 <style>
 .cv { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
 .cv h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
@@ -200,16 +241,18 @@ html,body{background:#0b0d10}
 <div class="cv">
   <section class="cv-todaywrap" id="seance-du-jour" data-draw="today"></section>
 
+  <section class="cv-race" id="provencale" data-draw="race"></section>
+
+  <section class="cv-section" id="objectifs">
+    <h2>Autres échéances</h2>
+    <div class="cv-goals" data-draw="goals"></div>
+  </section>
+
   <header class="cv-head" id="entete">
     <span class="cv-eyebrow">Bloc hiver · 23 nov → 17 jan · test FTP jeudi 14 jan</span>
     <h1>Coach Vélo Stan</h1>
     <p class="cv-lede" data-read lang="fr">FTP validée à <b><span data-draw="t-wkg" data-source="progression" data-field="wkg_actuel" data-row="0">—</span></b> W/kg (<span data-draw="t-ftp" data-source="progression" data-field="ftp_actuel" data-row="0">—</span> W) au dernier test. Pour viser <b><span data-draw="t-objw" data-source="progression" data-field="objectif_wkg" data-row="0">—</span></b> W/kg au test du 14 janvier, il faut <b><span data-draw="t-reqw" data-source="progression" data-field="rythme_requis_wkg" data-row="0">—</span></b> W/kg/mois, contre <b><span data-draw="t-moyw" data-source="progression" data-field="gain_mois_wkg" data-row="0">—</span></b> W/kg/mois de moyenne depuis mai.</p>
   </header>
-
-  <section class="cv-section" id="objectifs">
-    <h2>Objectifs 2027</h2>
-    <div class="cv-goals" data-draw="goals"></div>
-  </section>
 
   <section class="cv-kpis" id="compteurs">
     <div class="cv-card is-lead tap" id="kpi-dernier">
@@ -533,25 +576,77 @@ dash.draw('today', (el) => {
 </script>
 
 <script>
-dash.draw('goals', (el) => {
-  const d = dash.data('objectifs');
-  el.replaceChildren();
-  if (d.status !== 'ok') return;
-  const now = new Date(); now.setHours(0, 0, 0, 0);
+(function () {
   const mk = (t, c, x, p) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; p.append(e); return e; };
-  d.data.slice().sort((a, b) => a.date.localeCompare(b.date)).forEach((g) => {
-    const dt = new Date(g.date + 'T00:00');
-    const j = Math.round((dt - now) / 86400000);
-    if (j < -1) return;
-    const c = mk('div', 'cv-goal tap', null, el);
-    const top = mk('div', 'gt', null, c);
-    mk('span', 'gj', j > 0 ? 'J-' + j : (j === 0 ? "Aujourd'hui" : 'Fait'), top);
-    mk('span', 'gw', j > 13 ? Math.floor(j / 7) + ' sem.' : '', top);
-    mk('div', 'gn', g.nom, c);
-    mk('div', 'gd', dt.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) + (g.confirme ? '' : ' · date à confirmer') + ' · ' + g.lieu, c);
-    const m = mk('div', 'cv-more', null, c); mk('p', null, g.detail, m);
+  const day = (s) => new Date(s + 'T00:00');
+  let timer = null;
+  dash.draw('race', (el) => {
+    const d = dash.data('objectifs'), ph = dash.data('phases');
+    el.replaceChildren();
+    if (d.status !== 'ok') return;
+    const g = d.data.find((x) => x.prio);
+    if (!g) return;
+    const target = new Date(g.date + 'T' + (g.heure || '08:00'));
+    mk('div', 'rk', 'Objectif prioritaire', el);
+    const h = mk('div', 'rh', null, el);
+    mk('div', 'rn', g.nom, h);
+    mk('div', 'rs', g.sous + ' · ' + new Date(g.date + 'T12:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) + ' · ' + g.lieu, h);
+    const cd = mk('div', 'rc', null, el);
+    const unit = (lab) => { const b = mk('div', 'ru', null, cd); const v = mk('span', 'rv', '—', b); mk('span', 'rl', lab, b); return v; };
+    const vj = unit('jours'), vh = unit('heures'), vm = unit('min'), vs = unit('sec');
+    const tick = () => {
+      let ms = Math.max(0, target - new Date());
+      const D = Math.floor(ms / 864e5); ms -= D * 864e5;
+      const H = Math.floor(ms / 36e5); ms -= H * 36e5;
+      const M = Math.floor(ms / 6e4); ms -= M * 6e4;
+      const S = Math.floor(ms / 1e3);
+      vj.textContent = D; vh.textContent = String(H).padStart(2, '0'); vm.textContent = String(M).padStart(2, '0'); vs.textContent = String(S).padStart(2, '0');
+    };
+    tick(); if (timer) clearInterval(timer); timer = setInterval(tick, 1000);
+    const weeks = Math.ceil((day(g.date) - new Date()) / (7 * 864e5));
+    mk('div', 'rw', weeks + ' semaines d’entraînement restantes', el);
+    if (g.stats) { const st = mk('div', 'rst', null, el); g.stats.forEach(([v, l]) => { const b = mk('div', null, null, st); mk('b', null, v, b); mk('span', null, l, b); }); }
+    // timeline
+    if (ph.status === 'ok' && ph.data.length) {
+      const t0 = day(ph.data[0].debut), t1 = day(g.date), span = t1 - t0;
+      const pct = (dt) => Math.max(0, Math.min(100, (dt - t0) / span * 100));
+      const tl = mk('div', 'rt', null, el);
+      const bar = mk('div', 'rb', null, tl);
+      const now = new Date();
+      ph.data.forEach((p, i) => {
+        const seg = mk('div', 'rseg p' + i, null, bar);
+        const a = pct(day(p.debut)), b = pct(new Date(day(p.fin).getTime() + 864e5));
+        seg.style.left = a + '%'; seg.style.width = (b - a) + '%';
+        if (now >= day(p.debut) && now <= new Date(day(p.fin).getTime() + 864e5)) seg.classList.add('cur');
+      });
+      const done = mk('div', 'rdone', null, bar); done.style.width = pct(now) + '%';
+      const me = mk('div', 'rnow', null, bar); me.style.left = pct(now) + '%';
+      d.data.filter((x) => !x.prio).forEach((x) => {
+        const m = mk('div', 'rms' + (x.statut === 'confirmé' ? '' : ' off'), null, bar); m.style.left = pct(day(x.date)) + '%'; m.title = x.nom;
+      });
+      const lg = mk('div', 'rlg', null, tl);
+      ph.data.forEach((p, i) => { const r = mk('div', 'rli' + (now >= day(p.debut) && now <= new Date(day(p.fin).getTime() + 864e5) ? ' cur' : ''), null, lg); mk('i', 'p' + i, null, r); mk('b', null, p.nom, r); mk('span', null, new Date(p.debut + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' }) + ' → ' + new Date(p.fin + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' }) + ' · ' + p.detail, r); });
+      const prog = Math.round(pct(now));
+      mk('div', 'rpg', 'Préparation accomplie : ' + prog + ' %', tl);
+    }
   });
-});
+  dash.draw('goals', (el) => {
+    const d = dash.data('objectifs');
+    el.replaceChildren();
+    if (d.status !== 'ok') return;
+    const now = new Date(); now.setHours(0, 0, 0, 0);
+    d.data.filter((g) => !g.prio).sort((a, b) => a.date.localeCompare(b.date)).forEach((g) => {
+      const dt = day(g.date), j = Math.round((dt - now) / 864e5);
+      if (j < -1) return;
+      const c = mk('div', 'cv-goal' + (g.statut === 'confirmé' ? '' : ' is-off'), null, el);
+      mk('div', 'gj', j > 0 ? 'J-' + j : (j === 0 ? "Aujourd'hui" : 'Fait'), c);
+      const t = mk('div', 'gx', null, c);
+      mk('div', 'gn', g.nom, t);
+      mk('div', 'gd', dt.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' }) + ' · ' + g.sous, t);
+      if (g.statut !== 'confirmé') mk('span', 'gs', g.statut, c);
+    });
+  });
+})();
 </script>
 <p class="cv-foot">Mis à jour le <span id="maj">—</span> · FTP = 95 % de la moyenne 20 min · 83 kg.</p>
 </div></body></html>
