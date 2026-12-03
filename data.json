@@ -277,35 +277,20 @@
    "jour": "Ven 4 déc",
    "date": "2026-12-04",
    "fin": "2026-12-04",
-   "seance": "Z2 + sweet spot",
-   "duree": "75 min",
-   "contenu": "Home-trainer : Z2 + 2×10 min @245 W en fin de séance",
-   "objectif": "Remplacer la sortie longue du week-end (indisponible) : garder le volume et le travail de durabilité.",
+   "seance": "Z2 récupération",
+   "duree": "60 min",
+   "contenu": "Z2 souple 180-195 W, sans sweet spot",
+   "objectif": "Absorber la charge de la semaine : 2 séances d'intensité écourtées = signal de fatigue.",
    "etapes": [
     [
      "10 min",
      "Échauffement",
-     "150 → 185 W"
+     "150 → 180 W"
     ],
     [
-     "40 min",
+     "45 min",
      "Z2",
-     "188-200 W · cadence 85-95"
-    ],
-    [
-     "10 min",
-     "Sweet spot 1",
-     "245 W"
-    ],
-    [
-     "5 min",
-     "Z2",
-     "185 W"
-    ],
-    [
-     "10 min",
-     "Sweet spot 2",
-     "245-250 W"
+     "180-195 W · cadence 85-95"
     ],
     [
      "5 min",
@@ -314,12 +299,20 @@
     ]
    ],
    "conseils": [
-    "Si seulement 45-50 min dispo : 10 min échauffement + 30 min Z2 + 1×10 min @245 W.",
-    "Pas de séance le week-end : repos complet, ça ne coûte rien sur une semaine."
+    "Pas de sweet spot cette semaine.",
+    "Si VFC < 50 : repos complet."
    ]
   }
  ],
  "seances": [
+  {
+   "date": "2026-12-03",
+   "type": "VO2 max",
+   "puissance": "3×4 min @294-300 W (prévu 4)",
+   "fc": "—",
+   "tss": 48,
+   "note": "3 rép sur 4, très dur. 2e séance écourtée de la semaine → fatigue accumulée, marche +4 W trop tôt"
+  },
   {
    "date": "2026-12-01",
    "type": "Over-Under",
@@ -473,7 +466,7 @@
    "note": "FTP 258 W"
   }
  ],
- "maj": "2026-12-01",
+ "maj": "2026-12-03",
  "objectifs": [
   {
    "id": "prov",
