@@ -144,7 +144,15 @@ html,body{background:#0b0d10}
 .cv-card.tap .cv-label{padding-right:18px}.cv tr.tap td:nth-child(4){padding-right:22px!important}
 .cv-eq{opacity:.75;font-size:10.5px!important;margin-top:2px}
 .cv-big small{font-size:12px!important;white-space:nowrap}
-</style><script>window.CV_BUILD='1796125866';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script></head><body><div id="dash-root">
+.cv-goals{display:flex;flex-direction:column;gap:8px}
+.cv-goal{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:4px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.cv-goal .gt{display:flex;gap:10px;align-items:baseline}
+.cv-goal .gj{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:700;font-size:20px;color:var(--accent)}
+.cv-goal .gw{font-size:12px;color:var(--color-fg-muted)}
+.cv-goal .gn{font-weight:600;font-size:15px}
+.cv-goal .gd{font-size:12px;color:var(--color-fg-muted)}
+.cv>#objectifs{order:2}
+</style><script>window.CV_BUILD='1796291084';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script></head><body><div id="dash-root">
 <style>
 .cv { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
 .cv h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
@@ -197,6 +205,11 @@ html,body{background:#0b0d10}
     <h1>Coach Vélo Stan</h1>
     <p class="cv-lede" data-read lang="fr">FTP validée à <b><span data-draw="t-wkg" data-source="progression" data-field="wkg_actuel" data-row="0">—</span></b> W/kg (<span data-draw="t-ftp" data-source="progression" data-field="ftp_actuel" data-row="0">—</span> W) au dernier test. Pour viser <b><span data-draw="t-objw" data-source="progression" data-field="objectif_wkg" data-row="0">—</span></b> W/kg au test du 14 janvier, il faut <b><span data-draw="t-reqw" data-source="progression" data-field="rythme_requis_wkg" data-row="0">—</span></b> W/kg/mois, contre <b><span data-draw="t-moyw" data-source="progression" data-field="gain_mois_wkg" data-row="0">—</span></b> W/kg/mois de moyenne depuis mai.</p>
   </header>
+
+  <section class="cv-section" id="objectifs">
+    <h2>Objectifs 2027</h2>
+    <div class="cv-goals" data-draw="goals"></div>
+  </section>
 
   <section class="cv-kpis" id="compteurs">
     <div class="cv-card is-lead tap" id="kpi-dernier">
@@ -519,5 +532,26 @@ dash.draw('today', (el) => {
 });
 </script>
 
+<script>
+dash.draw('goals', (el) => {
+  const d = dash.data('objectifs');
+  el.replaceChildren();
+  if (d.status !== 'ok') return;
+  const now = new Date(); now.setHours(0, 0, 0, 0);
+  const mk = (t, c, x, p) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; p.append(e); return e; };
+  d.data.slice().sort((a, b) => a.date.localeCompare(b.date)).forEach((g) => {
+    const dt = new Date(g.date + 'T00:00');
+    const j = Math.round((dt - now) / 86400000);
+    if (j < -1) return;
+    const c = mk('div', 'cv-goal tap', null, el);
+    const top = mk('div', 'gt', null, c);
+    mk('span', 'gj', j > 0 ? 'J-' + j : (j === 0 ? "Aujourd'hui" : 'Fait'), top);
+    mk('span', 'gw', j > 13 ? Math.floor(j / 7) + ' sem.' : '', top);
+    mk('div', 'gn', g.nom, c);
+    mk('div', 'gd', dt.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) + (g.confirme ? '' : ' · date à confirmer') + ' · ' + g.lieu, c);
+    const m = mk('div', 'cv-more', null, c); mk('p', null, g.detail, m);
+  });
+});
+</script>
 <p class="cv-foot">Mis à jour le <span id="maj">—</span> · FTP = 95 % de la moyenne 20 min · 83 kg.</p>
 </div></body></html>

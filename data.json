@@ -473,5 +473,28 @@
    "note": "FTP 258 W"
   }
  ],
- "maj": "2026-12-01"
+ "maj": "2026-12-01",
+ "objectifs": [
+  {
+   "date": "2027-01-14",
+   "nom": "Test FTP",
+   "lieu": "Home-trainer",
+   "detail": "Viser 290 W · 3,58 W/kg à 81 kg",
+   "confirme": true
+  },
+  {
+   "date": "2027-06-12",
+   "nom": "T24 Île de Ré",
+   "lieu": "Les Portes-en-Ré · relais à 4",
+   "detail": "Relais vélo sur 12 h, parcours plat : efforts répétés au seuil, de jour et de nuit",
+   "confirme": false
+  },
+  {
+   "date": "2027-06-26",
+   "nom": "La Provençale — parcours de la Lure",
+   "lieu": "Manosque",
+   "detail": "~166 km · ~3 100 m D+ · montée de la Lure",
+   "confirme": false
+  }
+ ]
 }
