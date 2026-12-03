@@ -67,7 +67,7 @@
    "fin": "2026-12-06",
    "mardi": "O/U 3×12 min (1′@305 / 3′@255 W)",
    "jeudi": "VO2 4×4 min @292-300 W",
-   "we": "Z2 long + durabilité",
+   "we": "Escalade ven. · repos week-end",
    "type": "Travail",
    "focus": "Augmenter le temps passé au-dessus du seuil avec l'Over-Under. VO2 +2 W."
   },
@@ -75,8 +75,8 @@
    "sem": "S3",
    "debut": "2026-12-07",
    "fin": "2026-12-13",
-   "mardi": "Seuil 3×12 min @265-275 W",
-   "jeudi": "30\"/15\" 2×10 @305-315 W",
+   "mardi": "Seuil 3×12 min @260-270 W",
+   "jeudi": "30\"/15\" 2×10 @300-310 W",
    "we": "Z2 long + sprints",
    "type": "Travail",
    "focus": "Seuil franc à 265-275 W et première séance 30\"/15\". Semaine la plus dure du premier bloc."
@@ -85,8 +85,8 @@
    "sem": "S4",
    "debut": "2026-12-14",
    "fin": "2026-12-20",
-   "mardi": "SST 3×15 min @250-260 W",
-   "jeudi": "30\"/15\" 2×10 @310-315 W",
+   "mardi": "SST 3×15 min @245-255 W",
+   "jeudi": "30\"/15\" 2×10 @305-310 W",
    "we": "Z2 long + durabilité",
    "type": "Travail",
    "focus": "Volume SST maximal (45 min) et 30\"/15\" à 310 W. Fin du premier mésocycle."
@@ -105,8 +105,8 @@
    "sem": "S6",
    "debut": "2026-12-28",
    "fin": "2027-01-03",
-   "mardi": "O/U 3×15 min",
-   "jeudi": "30\"/15\" 3×10 @310-320 W",
+   "mardi": "O/U 3×15 min (1′@300 / 3′@250 W)",
+   "jeudi": "30\"/15\" 3×10 @305-315 W",
    "we": "Z2 long + sprints",
    "type": "Travail",
    "focus": "Reprise de charge : Over-Under long 3×15 min et 30\"/15\" ×3."
@@ -115,8 +115,8 @@
    "sem": "S7",
    "debut": "2027-01-04",
    "fin": "2027-01-10",
-   "mardi": "Seuil 3×15 min @270-279 W",
-   "jeudi": "30\"/15\" 3×12 @310-320 W",
+   "mardi": "Seuil 3×15 min @265-275 W",
+   "jeudi": "30\"/15\" 3×12 @305-315 W",
    "we": "Z2 long + durabilité",
    "type": "Travail",
    "focus": "Pic de charge : seuil 3×15 min à 270-279 W. Dernière grosse semaine avant le test."
@@ -277,31 +277,10 @@
    "jour": "Ven 4 déc",
    "date": "2026-12-04",
    "fin": "2026-12-04",
-   "seance": "Z2 récupération",
-   "duree": "60 min",
-   "contenu": "Z2 souple 180-195 W, sans sweet spot",
-   "objectif": "Absorber la charge de la semaine : 2 séances d'intensité écourtées = signal de fatigue.",
-   "etapes": [
-    [
-     "10 min",
-     "Échauffement",
-     "150 → 180 W"
-    ],
-    [
-     "45 min",
-     "Z2",
-     "180-195 W · cadence 85-95"
-    ],
-    [
-     "5 min",
-     "Retour au calme",
-     "130 W"
-    ]
-   ],
-   "conseils": [
-    "Pas de sweet spot cette semaine.",
-    "Si VFC < 50 : repos complet."
-   ]
+   "seance": "Escalade",
+   "duree": "—",
+   "contenu": "Pas de vélo. Week-end : repos complet.",
+   "objectif": "Récupération vélo avant la semaine 3."
   }
  ],
  "seances": [
