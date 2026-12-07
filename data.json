@@ -294,10 +294,10 @@
   {
    "date": "2026-12-07",
    "type": "Z2",
-   "puissance": "190-200 W (prévu)",
+   "puissance": "204 W",
    "fc": "111 (bug) · 148 fin",
    "tss": 42,
-   "note": "Ressenti facile. FC moyenne faussée par le capteur poignet ; 148 bpm sur les 15 dernières min = plafond Z2 atteint"
+   "note": "Au-dessus de la cible 190-200 W. Sans ventilateur → dérive à 148 bpm en fin. Capteur poignet bugué au début"
   },
   {
    "date": "2026-12-03",
