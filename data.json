@@ -134,23 +134,23 @@
  ],
  "plan": [
   {
-   "jour": "Lun 30 nov",
-   "date": "2026-11-30",
-   "fin": "2026-11-30",
+   "jour": "Lun 7 déc",
+   "date": "2026-12-07",
+   "fin": "2026-12-07",
    "seance": "Z2",
    "duree": "50 min",
-   "contenu": "185-200 W, plafond FC 148 bpm",
-   "objectif": "Base aérobie sous LT1 — récupération active après le week-end.",
+   "contenu": "190-200 W, FC ≤ 140",
+   "objectif": "Reprise après une semaine de repos partiel — base aérobie.",
    "etapes": [
     [
      "10 min",
      "Échauffement",
-     "150 → 180 W progressif"
+     "150 → 185 W"
     ],
     [
      "35 min",
      "Z2",
-     "188-200 W · cadence 85-95"
+     "190-200 W · cadence 85-95"
     ],
     [
      "5 min",
@@ -159,28 +159,28 @@
     ]
    ],
    "conseils": [
-    "Capteur poignet : lance le chrono après 5 min de pédalage.",
-    "Juge à la puissance tant que la FC n'est pas fiable."
+    "Plafond 200 W, même si c'est facile.",
+    "Lance le chrono après 5 min de pédalage (capteur poignet)."
    ]
   },
   {
-   "jour": "Mar 1 déc",
-   "date": "2026-12-01",
-   "fin": "2026-12-01",
-   "seance": "Over-Under",
+   "jour": "Mar 8 déc",
+   "date": "2026-12-08",
+   "fin": "2026-12-08",
+   "seance": "Seuil",
    "duree": "53 min",
-   "contenu": "3×12 min (1 min @305 W / 3 min @255 W), 3 min récup",
-   "objectif": "Apprendre à éliminer le lactate au-dessus du seuil — 9 min au-dessus de FTP.",
+   "contenu": "3×12 min @260-270 W, 3 min récup",
+   "objectif": "Repousser le seuil : 36 min à 93-97 % FTP.",
    "etapes": [
     [
      "8 min",
      "Échauffement",
-     "150 → 200 W + 2×30 s @290 W"
+     "150 → 200 W + 2×30 s @280 W"
     ],
     [
      "12 min",
-     "O/U 1",
-     "3 × (1 min @305 W + 3 min @255 W)"
+     "Seuil 1",
+     "260 W · cadence 88-95"
     ],
     [
      "3 min",
@@ -189,8 +189,8 @@
     ],
     [
      "12 min",
-     "O/U 2",
-     "Idem"
+     "Seuil 2",
+     "265 W"
     ],
     [
      "3 min",
@@ -199,8 +199,8 @@
     ],
     [
      "12 min",
-     "O/U 3",
-     "Idem — tiens les 255 W après chaque over"
+     "Seuil 3",
+     "265-270 W"
     ],
     [
      "3 min",
@@ -209,58 +209,43 @@
     ]
    ],
    "conseils": [
-    "Les « under » à 255 W sont la vraie séance : ne pas descendre en dessous.",
-    "Si le 3e bloc casse, garde les overs à 300 W plutôt que d'arrêter."
+    "Effort perçu 8/10 max sur le 3e bloc.",
+    "Si le bloc 2 est à 9/10 : bloc 3 à 260 W."
    ]
   },
   {
-   "jour": "Jeu 3 déc",
-   "date": "2026-12-03",
-   "fin": "2026-12-03",
-   "seance": "VO2 max",
-   "duree": "50 min",
-   "contenu": "4×4 min @294-300 W, 4 min récup @160 W, cadence 95-105",
-   "objectif": "Progression du plafond VO2 : +4 W vs jeudi dernier.",
+   "jour": "Jeu 10 déc",
+   "date": "2026-12-10",
+   "fin": "2026-12-10",
+   "seance": "30\"/15\"",
+   "duree": "47 min",
+   "contenu": "2 séries de 10 × (30 s @300-310 W / 15 s @160 W)",
+   "objectif": "Accumuler du temps près de VO2max sans l'usure des 4 min.",
    "etapes": [
     [
      "12 min",
      "Échauffement",
-     "150 → 200 W + 2×1 min @300 W"
+     "150 → 200 W + 2×1 min @280 W"
     ],
     [
-     "4 min",
-     "VO2 1",
-     "294 W"
+     "7 min 30",
+     "Série 1",
+     "10 × 30 s @300 W / 15 s @160 W"
     ],
     [
-     "4 min",
+     "5 min",
      "Récup",
-     "160 W"
+     "150 W"
     ],
     [
-     "4 min",
-     "VO2 2",
-     "296 W"
+     "7 min 30",
+     "Série 2",
+     "10 × 30 s @305-310 W / 15 s @160 W"
     ],
     [
-     "4 min",
-     "Récup",
-     "160 W"
-    ],
-    [
-     "4 min",
-     "VO2 3",
-     "298 W"
-    ],
-    [
-     "4 min",
-     "Récup",
-     "160 W"
-    ],
-    [
-     "4 min",
-     "VO2 4",
-     "300 W"
+     "10 min",
+     "Z2",
+     "185 W"
     ],
     [
      "5 min",
@@ -269,18 +254,45 @@
     ]
    ],
    "conseils": [
-    "Même schéma négatif que la semaine dernière.",
-    "Si la 4e rép est la plus dure mais tenue : on passe à 5 rép en S4."
+    "Cadence haute 100-110 sur les 30 s.",
+    "Les 15 s sont actives : ne t'arrête pas de pédaler.",
+    "Glucides 30 min avant."
    ]
   },
   {
-   "jour": "Ven 4 déc",
-   "date": "2026-12-04",
-   "fin": "2026-12-04",
-   "seance": "Escalade",
-   "duree": "—",
-   "contenu": "Pas de vélo. Week-end : repos complet.",
-   "objectif": "Récupération vélo avant la semaine 3."
+   "jour": "Week-end",
+   "date": "2026-12-12",
+   "fin": "2026-12-13",
+   "seance": "Z2 long (optionnel)",
+   "duree": "1h30-2h",
+   "contenu": "Z2 FC < 145 + 6×10 s sprints, ou autre sport",
+   "objectif": "Volume aérobie — début de la base pour la Provençale.",
+   "etapes": [
+    [
+     "15 min",
+     "Échauffement",
+     "150 → 185 W"
+    ],
+    [
+     "60-90 min",
+     "Z2",
+     "180-200 W · FC < 145"
+    ],
+    [
+     "6 × 10 s",
+     "Sprints",
+     "Toutes les 10 min"
+    ],
+    [
+     "10 min",
+     "Retour au calme",
+     "Souple"
+    ]
+   ],
+   "conseils": [
+    "60 g glucides/h au-delà d'1h30.",
+    "Si VFC < 50 dimanche matin : repos."
+   ]
   }
  ],
  "seances": [
@@ -445,7 +457,7 @@
    "note": "FTP 258 W"
   }
  ],
- "maj": "2026-12-03",
+ "maj": "2026-12-07",
  "objectifs": [
   {
    "id": "prov",
