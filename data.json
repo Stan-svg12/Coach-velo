@@ -292,6 +292,14 @@
  ],
  "seances": [
   {
+   "date": "2026-12-07",
+   "type": "Z2",
+   "puissance": "190-200 W (prévu)",
+   "fc": "111 (bug) · 148 fin",
+   "tss": 42,
+   "note": "Ressenti facile. FC moyenne faussée par le capteur poignet ; 148 bpm sur les 15 dernières min = plafond Z2 atteint"
+  },
+  {
    "date": "2026-12-03",
    "type": "VO2 max",
    "puissance": "3×4 min @294-300 W (prévu 4)",
