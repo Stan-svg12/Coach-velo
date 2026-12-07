@@ -193,7 +193,7 @@ html,body{background:#0b0d10}
 .cv-goal.is-off{opacity:.55;border-style:dashed}.cv-goal.is-off .gj{color:var(--color-fg-muted)}
 .cv-goal .gs{font-size:10px;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--color-fg-muted);border-radius:999px;padding:2px 8px;color:var(--color-fg-muted);white-space:nowrap}
 @media (prefers-reduced-motion:no-preference){.cv-race .rnow{animation:cvpulse 2s ease-in-out infinite}@keyframes cvpulse{50%{box-shadow:0 0 0 2px #0b0d10,0 0 10px 2px rgba(255,255,255,.6)}}}
-</style><script>window.CV_BUILD='1796636475';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script></head><body><div id="dash-root">
+</style><script>window.CV_BUILD='1796640920';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script></head><body><div id="dash-root">
 <style>
 .cv { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
 .cv h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
@@ -226,6 +226,7 @@ html,body{background:#0b0d10}
 .cv tr.is-past td { color: var(--color-fg-muted); }
 .cv-pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: var(--cds-font-size-caption); border: 1px solid var(--color-border-line); white-space: nowrap; }
 .cv-pill.t-Décharge { border-color: var(--color-warn); color: var(--color-warn); }
+.cv-pill.t-Vacances { border-color:#4aa3ff; color:#4aa3ff; } .cv-pill.t-Reprise { border-color: var(--color-ok); color: var(--color-ok); }
 .cv-pill.t-Test { border-color: var(--color-bad); color: var(--color-bad); }
 .cv-pill.t-Travail { color: var(--color-fg-muted); }
 .cv-band { position: relative; height: 10px; min-width: 120px; background: color-mix(in srgb, var(--color-fg) 6%, transparent); border-radius: 5px; }
@@ -249,9 +250,9 @@ html,body{background:#0b0d10}
   </section>
 
   <header class="cv-head" id="entete">
-    <span class="cv-eyebrow">Bloc hiver · 23 nov → 17 jan · test FTP jeudi 14 jan</span>
+    <span class="cv-eyebrow">Bloc hiver · 23 nov → 24 jan · test FTP jeudi 21 jan</span>
     <h1>Coach Vélo Stan</h1>
-    <p class="cv-lede" data-read lang="fr">FTP validée à <b><span data-draw="t-wkg" data-source="progression" data-field="wkg_actuel" data-row="0">—</span></b> W/kg (<span data-draw="t-ftp" data-source="progression" data-field="ftp_actuel" data-row="0">—</span> W) au dernier test. Pour viser <b><span data-draw="t-objw" data-source="progression" data-field="objectif_wkg" data-row="0">—</span></b> W/kg au test du 14 janvier, il faut <b><span data-draw="t-reqw" data-source="progression" data-field="rythme_requis_wkg" data-row="0">—</span></b> W/kg/mois, contre <b><span data-draw="t-moyw" data-source="progression" data-field="gain_mois_wkg" data-row="0">—</span></b> W/kg/mois de moyenne depuis mai.</p>
+    <p class="cv-lede" data-read lang="fr">FTP validée à <b><span data-draw="t-wkg" data-source="progression" data-field="wkg_actuel" data-row="0">—</span></b> W/kg (<span data-draw="t-ftp" data-source="progression" data-field="ftp_actuel" data-row="0">—</span> W) au dernier test. Pour viser <b><span data-draw="t-objw" data-source="progression" data-field="objectif_wkg" data-row="0">—</span></b> W/kg au test du 21 janvier, il faut <b><span data-draw="t-reqw" data-source="progression" data-field="rythme_requis_wkg" data-row="0">—</span></b> W/kg/mois, contre <b><span data-draw="t-moyw" data-source="progression" data-field="gain_mois_wkg" data-row="0">—</span></b> W/kg/mois de moyenne depuis mai.</p>
   </header>
 
   <section class="cv-kpis" id="compteurs">
@@ -277,7 +278,7 @@ html,body{background:#0b0d10}
       <div class="cv-more"><div class="mt">Zones à 279 W</div><div class="kv"><span>Z2</span><b>170-205 W · FC ≤ 148</b><span>Tempo</span><b>205-243 W</b><span>SST</span><b>245-260 W</b><span>Seuil</span><b>243-279 W</b><span>VO2</span><b>279-307 W</b><span>Anaérobie</span><b>&gt; 307 W</b></div></div>
     </div>
     <div class="cv-card tap" id="kpi-objectif">
-      <span class="cv-label">Rythme requis pour le 14 jan</span>
+      <span class="cv-label">Rythme requis pour le 21 jan</span>
       <span class="cv-big"><span data-draw="k-reqw" data-source="progression" data-field="rythme_requis_wkg" data-row="0">—</span><small>W/kg/mois</small></span>
       <span class="cv-sub">Encore <span data-draw="k-restew" data-source="progression" data-field="gain_requis_wkg" data-row="0">—</span> W/kg (→ <span data-draw="k-objw" data-source="progression" data-field="objectif_wkg" data-row="0">—</span>) en <span data-draw="k-moisr" data-source="progression" data-field="mois_restants" data-row="0">—</span> mois · <span data-draw="k-verdict">—</span></span>
       <span class="cv-sub cv-eq">Soit <span data-draw="k-req" data-source="progression" data-field="rythme_requis" data-row="0">—</span> W/mois (<span data-draw="k-reste" data-source="progression" data-field="gain_requis" data-row="0">—</span> W → <span data-draw="k-obj" data-source="progression" data-field="objectif" data-row="0">—</span> W, à 81 kg)</span>
@@ -327,17 +328,17 @@ html,body{background:#0b0d10}
 </div>
 
 <script>
-const OBJ_DATE = '2027-01-14';
+const OBJ_DATE = '2027-01-21';
 const MOIS = (a, b) => (new Date(b) - new Date(a)) / (1000 * 60 * 60 * 24 * 30.44);
 window.cvMois = MOIS;
 
 dash.calc('progression', {
   title: 'Progression FTP',
-  description: 'Gains depuis le dernier test et depuis mai, et rythme nécessaire pour l’objectif du 14 janvier.',
+  description: 'Gains depuis le dernier test et depuis mai, et rythme nécessaire pour l’objectif du 21 janvier.',
   inputs: ['ftp'],
   fn: (ftp) => {
     const tests = ftp.filter((r) => r.kind === 'test').sort((a, b) => a.date.localeCompare(b.date));
-    const obj = ftp.find((r) => r.kind === 'objectif' && r.date === '2027-01-14');
+    const obj = ftp.find((r) => r.kind === 'objectif' && r.date === '2027-01-21');
     if (tests.length < 2) return [];
     const first = tests[0], prev = tests[tests.length - 2], last = tests[tests.length - 1];
     const m = (a, b) => (new Date(b) - new Date(a)) / (1000 * 60 * 60 * 24 * 30.44);

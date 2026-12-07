@@ -29,11 +29,11 @@
    "label": "Test 19 nov"
   },
   {
-   "date": "2027-01-14",
+   "date": "2027-01-21",
    "ftp": 290,
    "wkg": 3.58,
    "kind": "objectif",
-   "label": "Objectif test 14 jan (81 kg)"
+   "label": "Objectif test 21 jan (81 kg)"
   },
   {
    "date": "2027-04-15",
@@ -89,47 +89,47 @@
    "jeudi": "30\"/15\" 2×10 @305-310 W",
    "we": "Mer. option : Z2",
    "type": "Travail",
-   "focus": "Volume SST maximal (45 min) et 30\"/15\" à 310 W. Fin du premier mésocycle."
+   "focus": "Dernière semaine chargée avant les vacances : volume SST max + 30\"/15\" à 305-310 W."
   },
   {
    "sem": "S5",
    "debut": "2026-12-21",
-   "fin": "2026-12-27",
-   "mardi": "Z2 + sprints 6×10 s",
-   "jeudi": "Sprints courts",
-   "we": "Mer. option : Z2",
-   "type": "Décharge",
-   "focus": "Décharge de Noël : volume -40 %, intensité courte uniquement. L'adaptation se fait ici."
+   "fin": "2027-01-03",
+   "mardi": "Lun 21 : Z2 · Mar 22 : sprints 6×10 s",
+   "jeudi": "Vacances",
+   "we": "Escalade, padel, wing",
+   "type": "Vacances",
+   "focus": "Vacances du 23 déc au 3 jan : pas de vélo, sports plaisir. Sert de décharge du bloc."
   },
   {
    "sem": "S6",
-   "debut": "2026-12-28",
-   "fin": "2027-01-03",
-   "mardi": "O/U 3×15 min (1′@300 / 3′@250 W)",
-   "jeudi": "30\"/15\" 3×10 @305-315 W",
+   "debut": "2027-01-04",
+   "fin": "2027-01-10",
+   "mardi": "O/U 3×12 min (1′@300 / 3′@250 W)",
+   "jeudi": "30\"/15\" 2×10 @300-310 W",
    "we": "Mer. option : Z2",
-   "type": "Travail",
-   "focus": "Reprise de charge : Over-Under long 3×15 min et 30\"/15\" ×3."
+   "type": "Reprise",
+   "focus": "Reprise après 12 jours sans vélo : on remet la machine en route, cibles prudentes."
   },
   {
    "sem": "S7",
-   "debut": "2027-01-04",
-   "fin": "2027-01-10",
-   "mardi": "Seuil 3×15 min @265-275 W",
-   "jeudi": "30\"/15\" 3×12 @305-315 W",
+   "debut": "2027-01-11",
+   "fin": "2027-01-17",
+   "mardi": "Seuil 3×12 min @265-275 W",
+   "jeudi": "30\"/15\" 3×10 @305-315 W",
    "we": "Mer. option : Z2",
    "type": "Travail",
-   "focus": "Pic de charge : seuil 3×15 min à 270-279 W. Dernière grosse semaine avant le test."
+   "focus": "Dernière grosse semaine avant le test."
   },
   {
    "sem": "S8",
-   "debut": "2027-01-11",
-   "fin": "2027-01-17",
-   "mardi": "Activation",
-   "jeudi": "TEST FTP 14 jan — viser 305 W/20 min",
-   "we": "Récup",
+   "debut": "2027-01-18",
+   "fin": "2027-01-24",
+   "mardi": "Activation : 3×1 min @300 W",
+   "jeudi": "TEST FTP jeudi 21 jan",
+   "we": "Repos",
    "type": "Test",
-   "focus": "Affûtage puis test jeudi 14 jan. Départ 290 W, viser 305 W de moyenne sur 20 min, soit FTP 290 W."
+   "focus": "Affûtage puis test jeudi 21 jan. Départ 285-290 W, viser 300-305 W de moyenne sur 20 min."
   }
  ],
  "plan": [
@@ -480,7 +480,7 @@
   },
   {
    "id": "ftp",
-   "date": "2027-01-14",
+   "date": "2027-01-21",
    "nom": "Test FTP",
    "sous": "Viser 290 W · 3,58 W/kg",
    "lieu": "Home-trainer",
@@ -501,12 +501,12 @@
   {
    "nom": "Bloc hiver",
    "debut": "2026-11-23",
-   "fin": "2027-01-17",
-   "detail": "FTP + VO2"
+   "fin": "2027-01-24",
+   "detail": "FTP + VO2 · vacances 23 déc → 3 jan"
   },
   {
    "nom": "Construction",
-   "debut": "2027-01-18",
+   "debut": "2027-01-25",
    "fin": "2027-05-02",
    "detail": "FTP → 300 W, sorties longues 2h30 → 4h"
   },
