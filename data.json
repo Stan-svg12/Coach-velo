@@ -77,7 +77,7 @@
    "fin": "2026-12-13",
    "mardi": "Seuil 3×12 min @260-270 W",
    "jeudi": "30\"/15\" 2×10 @300-310 W",
-   "we": "Z2 long + sprints",
+   "we": "Mer. option : Z2",
    "type": "Travail",
    "focus": "Seuil franc à 265-275 W et première séance 30\"/15\". Semaine la plus dure du premier bloc."
   },
@@ -87,7 +87,7 @@
    "fin": "2026-12-20",
    "mardi": "SST 3×15 min @245-255 W",
    "jeudi": "30\"/15\" 2×10 @305-310 W",
-   "we": "Z2 long + durabilité",
+   "we": "Mer. option : Z2",
    "type": "Travail",
    "focus": "Volume SST maximal (45 min) et 30\"/15\" à 310 W. Fin du premier mésocycle."
   },
@@ -97,7 +97,7 @@
    "fin": "2026-12-27",
    "mardi": "Z2 + sprints 6×10 s",
    "jeudi": "Sprints courts",
-   "we": "Z2 60 min",
+   "we": "Mer. option : Z2",
    "type": "Décharge",
    "focus": "Décharge de Noël : volume -40 %, intensité courte uniquement. L'adaptation se fait ici."
   },
@@ -107,7 +107,7 @@
    "fin": "2027-01-03",
    "mardi": "O/U 3×15 min (1′@300 / 3′@250 W)",
    "jeudi": "30\"/15\" 3×10 @305-315 W",
-   "we": "Z2 long + sprints",
+   "we": "Mer. option : Z2",
    "type": "Travail",
    "focus": "Reprise de charge : Over-Under long 3×15 min et 30\"/15\" ×3."
   },
@@ -117,7 +117,7 @@
    "fin": "2027-01-10",
    "mardi": "Seuil 3×15 min @265-275 W",
    "jeudi": "30\"/15\" 3×12 @305-315 W",
-   "we": "Z2 long + durabilité",
+   "we": "Mer. option : Z2",
    "type": "Travail",
    "focus": "Pic de charge : seuil 3×15 min à 270-279 W. Dernière grosse semaine avant le test."
   },
@@ -214,6 +214,36 @@
    ]
   },
   {
+   "jour": "Mer 9 déc (option)",
+   "date": "2026-12-09",
+   "fin": "2026-12-09",
+   "seance": "Z2 (si dispo)",
+   "duree": "50-75 min",
+   "contenu": "185-200 W, FC < 140",
+   "objectif": "Volume aérobie en plus, sans fatigue pour jeudi.",
+   "etapes": [
+    [
+     "10 min",
+     "Échauffement",
+     "150 → 185 W"
+    ],
+    [
+     "30-60 min",
+     "Z2",
+     "185-200 W"
+    ],
+    [
+     "5 min",
+     "Retour au calme",
+     "140 W"
+    ]
+   ],
+   "conseils": [
+    "Strictement Z2 : jeudi c'est 30\"/15\".",
+    "Si pas dispo : rien à rattraper."
+   ]
+  },
+  {
    "jour": "Jeu 10 déc",
    "date": "2026-12-10",
    "fin": "2026-12-10",
@@ -257,41 +287,6 @@
     "Cadence haute 100-110 sur les 30 s.",
     "Les 15 s sont actives : ne t'arrête pas de pédaler.",
     "Glucides 30 min avant."
-   ]
-  },
-  {
-   "jour": "Week-end",
-   "date": "2026-12-12",
-   "fin": "2026-12-13",
-   "seance": "Z2 long (optionnel)",
-   "duree": "1h30-2h",
-   "contenu": "Z2 FC < 145 + 6×10 s sprints, ou autre sport",
-   "objectif": "Volume aérobie — début de la base pour la Provençale.",
-   "etapes": [
-    [
-     "15 min",
-     "Échauffement",
-     "150 → 185 W"
-    ],
-    [
-     "60-90 min",
-     "Z2",
-     "180-200 W · FC < 145"
-    ],
-    [
-     "6 × 10 s",
-     "Sprints",
-     "Toutes les 10 min"
-    ],
-    [
-     "10 min",
-     "Retour au calme",
-     "Souple"
-    ]
-   ],
-   "conseils": [
-    "60 g glucides/h au-delà d'1h30.",
-    "Si VFC < 50 dimanche matin : repos."
    ]
   }
  ],
