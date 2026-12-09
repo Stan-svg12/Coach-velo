@@ -86,7 +86,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-20",
    "mardi": "SST 3×15 min @245-255 W",
-   "jeudi": "30\"/15\" 2×10 @310-315 W",
+   "jeudi": "30\"/15\" 2×10 @310 puis 315-320 W",
    "we": "Mer. option : Z2",
    "type": "Travail",
    "focus": "Dernière semaine chargée avant les vacances : volume SST max + 30\"/15\" à 305-310 W."
@@ -271,7 +271,7 @@
   {
    "date": "2026-12-09",
    "type": "30\"/15\"",
-   "puissance": "2×10 × 30 s @300 / 305-310 W",
+   "puissance": "Série 1 @300 W · série 2 @310-315 W",
    "fc": "150 (max 184)",
    "tss": 52,
    "note": "Pas super dur. FC série 1 ~170, série 2 ~175-184 : vraie zone VO2. Training Effect 3,4 aéro / 2,8 ana → monter la prochaine fois"
