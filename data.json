@@ -167,90 +167,18 @@
    "jour": "Mar 8 déc",
    "date": "2026-12-08",
    "fin": "2026-12-08",
-   "seance": "Seuil",
-   "duree": "53 min",
-   "contenu": "3×12 min @260-270 W, 3 min récup",
-   "objectif": "Repousser le seuil : 36 min à 93-97 % FTP.",
-   "etapes": [
-    [
-     "8 min",
-     "Échauffement",
-     "150 → 200 W + 2×30 s @280 W"
-    ],
-    [
-     "12 min",
-     "Seuil 1",
-     "260 W · cadence 88-95"
-    ],
-    [
-     "3 min",
-     "Récup",
-     "150 W"
-    ],
-    [
-     "12 min",
-     "Seuil 2",
-     "265 W"
-    ],
-    [
-     "3 min",
-     "Récup",
-     "150 W"
-    ],
-    [
-     "12 min",
-     "Seuil 3",
-     "265-270 W"
-    ],
-    [
-     "3 min",
-     "Retour au calme",
-     "130 W"
-    ]
-   ],
-   "conseils": [
-    "Effort perçu 8/10 max sur le 3e bloc.",
-    "Si le bloc 2 est à 9/10 : bloc 3 à 260 W."
-   ]
+   "seance": "Pas de séance",
+   "duree": "—",
+   "contenu": "Indisponible"
   },
   {
-   "jour": "Mer 9 déc (option)",
+   "jour": "Mer 9 déc",
    "date": "2026-12-09",
    "fin": "2026-12-09",
-   "seance": "Z2 (si dispo)",
-   "duree": "50-75 min",
-   "contenu": "185-200 W, FC < 140",
-   "objectif": "Volume aérobie en plus, sans fatigue pour jeudi.",
-   "etapes": [
-    [
-     "10 min",
-     "Échauffement",
-     "150 → 185 W"
-    ],
-    [
-     "30-60 min",
-     "Z2",
-     "185-200 W"
-    ],
-    [
-     "5 min",
-     "Retour au calme",
-     "140 W"
-    ]
-   ],
-   "conseils": [
-    "Strictement Z2 : jeudi c'est 30\"/15\".",
-    "Si pas dispo : rien à rattraper."
-   ]
-  },
-  {
-   "jour": "Jeu 10 déc",
-   "date": "2026-12-10",
-   "fin": "2026-12-10",
    "seance": "30\"/15\"",
    "duree": "47 min",
    "contenu": "2 séries de 10 × (30 s @300-310 W / 15 s @160 W)",
-   "objectif": "Accumuler du temps près de VO2max sans l'usure des 4 min.",
+   "objectif": "Point faible en priorité, jambes fraîches : accumuler du temps près de VO2max.",
    "etapes": [
     [
      "12 min",
@@ -288,6 +216,54 @@
     "Les 15 s sont actives : ne t'arrête pas de pédaler.",
     "Glucides 30 min avant."
    ]
+  },
+  {
+   "jour": "Jeu 10 déc",
+   "date": "2026-12-10",
+   "fin": "2026-12-10",
+   "seance": "Seuil (réduit)",
+   "duree": "45 min",
+   "contenu": "2×12 min @260-265 W, 4 min récup",
+   "objectif": "Garder le stimulus seuil le lendemain d'une séance dure : volume réduit.",
+   "etapes": [
+    [
+     "10 min",
+     "Échauffement",
+     "150 → 200 W + 2×30 s @280 W"
+    ],
+    [
+     "12 min",
+     "Seuil 1",
+     "260 W · cadence 88-95"
+    ],
+    [
+     "4 min",
+     "Récup",
+     "150 W"
+    ],
+    [
+     "12 min",
+     "Seuil 2",
+     "260-265 W"
+    ],
+    [
+     "7 min",
+     "Retour au calme",
+     "130 W"
+    ]
+   ],
+   "conseils": [
+    "2e jour d'intensité d'affilée : 8/10 max, sinon 2e bloc à 255 W.",
+    "Ventilateur à fond."
+   ]
+  },
+  {
+   "jour": "Ven 11 déc",
+   "date": "2026-12-11",
+   "fin": "2026-12-11",
+   "seance": "Escalade (matin)",
+   "duree": "—",
+   "contenu": "Pas de vélo"
   }
  ],
  "seances": [
