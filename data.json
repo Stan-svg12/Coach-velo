@@ -86,7 +86,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-20",
    "mardi": "SST 3×15 min @245-255 W",
-   "jeudi": "30\"/15\" 2×10 @305-310 W",
+   "jeudi": "30\"/15\" 2×10 @310-315 W",
    "we": "Mer. option : Z2",
    "type": "Travail",
    "focus": "Dernière semaine chargée avant les vacances : volume SST max + 30\"/15\" à 305-310 W."
@@ -253,7 +253,8 @@
     ]
    ],
    "conseils": [
-    "2e jour d'intensité d'affilée : 8/10 max, sinon 2e bloc à 255 W.",
+    "Si le bloc 2 passe à 7/10 ou moins : ajoute un 3e bloc de 12 min à 260 W.",
+    "Si 9/10 au bloc 1 : bloc 2 à 255 W.",
     "Ventilateur à fond."
    ]
   },
@@ -267,6 +268,14 @@
   }
  ],
  "seances": [
+  {
+   "date": "2026-12-09",
+   "type": "30\"/15\"",
+   "puissance": "2×10 × 30 s @300 / 305-310 W",
+   "fc": "150 (max 184)",
+   "tss": 52,
+   "note": "Pas super dur. FC série 1 ~170, série 2 ~175-184 : vraie zone VO2. Training Effect 3,4 aéro / 2,8 ana → monter la prochaine fois"
+  },
   {
    "date": "2026-12-07",
    "type": "Z2",
