@@ -221,13 +221,13 @@
    "jour": "Jeu 10 déc",
    "date": "2026-12-10",
    "fin": "2026-12-10",
-   "seance": "Seuil (réduit)",
-   "duree": "45 min",
-   "contenu": "2×12 min @260-265 W, 4 min récup",
-   "objectif": "Garder le stimulus seuil le lendemain d'une séance dure : volume réduit.",
+   "seance": "Seuil",
+   "duree": "53 min",
+   "contenu": "3×12 min @260-265 W, 3 min récup",
+   "objectif": "Séance complète : 30\"/15\" d'hier bien absorbé et pas de séance mardi.",
    "etapes": [
     [
-     "10 min",
+     "8 min",
      "Échauffement",
      "150 → 200 W + 2×30 s @280 W"
     ],
@@ -237,7 +237,7 @@
      "260 W · cadence 88-95"
     ],
     [
-     "4 min",
+     "3 min",
      "Récup",
      "150 W"
     ],
@@ -247,14 +247,23 @@
      "260-265 W"
     ],
     [
-     "7 min",
+     "3 min",
+     "Récup",
+     "150 W"
+    ],
+    [
+     "12 min",
+     "Seuil 3",
+     "260-265 W"
+    ],
+    [
+     "3 min",
      "Retour au calme",
      "130 W"
     ]
    ],
    "conseils": [
-    "Si le bloc 2 passe à 7/10 ou moins : ajoute un 3e bloc de 12 min à 260 W.",
-    "Si 9/10 au bloc 1 : bloc 2 à 255 W.",
+    "VFC < 55 ou bloc 1 à 9/10 : arrête-toi à 2 blocs.",
     "Ventilateur à fond."
    ]
   },
