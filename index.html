@@ -193,7 +193,7 @@ html,body{background:#0b0d10}
 .cv-goal.is-off{opacity:.55;border-style:dashed}.cv-goal.is-off .gj{color:var(--color-fg-muted)}
 .cv-goal .gs{font-size:10px;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--color-fg-muted);border-radius:999px;padding:2px 8px;color:var(--color-fg-muted);white-space:nowrap}
 @media (prefers-reduced-motion:no-preference){.cv-race .rnow{animation:cvpulse 2s ease-in-out infinite}@keyframes cvpulse{50%{box-shadow:0 0 0 2px #0b0d10,0 0 10px 2px rgba(255,255,255,.6)}}}
-</style><script>window.CV_BUILD='1797247402';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script><script>
+</style><script>window.CV_BUILD='1797247921';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script><script>
 window.cvFill = function (d) {
   // Si le plan détaillé ne couvre pas la semaine en cours, on le construit depuis le programme du bloc.
   const iso = (x) => x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0');
@@ -283,7 +283,7 @@ window.cvFill = function (d) {
   </section>
 
   <header class="cv-head" id="entete">
-    <span class="cv-eyebrow">Bloc hiver · 23 nov → 24 jan · test FTP jeudi 21 jan</span>
+    <span class="cv-eyebrow">Bloc hiver · 23 nov → 24 jan · coupure 21 déc → 3 jan · test FTP jeudi 21 jan</span>
     <h1>Coach Vélo Stan</h1>
     <p class="cv-lede" data-read lang="fr">FTP validée à <b><span data-draw="t-wkg" data-source="progression" data-field="wkg_actuel" data-row="0">—</span></b> W/kg (<span data-draw="t-ftp" data-source="progression" data-field="ftp_actuel" data-row="0">—</span> W) au dernier test. Pour viser <b><span data-draw="t-objw" data-source="progression" data-field="objectif_wkg" data-row="0">—</span></b> W/kg au test du 21 janvier, il faut <b><span data-draw="t-reqw" data-source="progression" data-field="rythme_requis_wkg" data-row="0">—</span></b> W/kg/mois, contre <b><span data-draw="t-moyw" data-source="progression" data-field="gain_mois_wkg" data-row="0">—</span></b> W/kg/mois de moyenne depuis mai.</p>
   </header>
@@ -338,8 +338,8 @@ window.cvFill = function (d) {
   </section>
 
   <section class="cv-section" id="bloc-hiver">
-    <h2>Bloc hiver — 8 semaines</h2>
-    <p class="cv-note">Lundi Z2, mardi seuil/SST, jeudi VO2. Mercredi Z2 en option. Vacances du 23 déc au 3 jan (sports plaisir), test FTP jeudi 21 jan.</p>
+    <h2>Bloc hiver</h2>
+    <p class="cv-note">Lundi Z2, mardi seuil/SST, jeudi VO2, mercredi Z2 en option. Coupure du 21 déc au 3 jan (sports plaisir), test FTP jeudi 21 jan.</p>
     <div class="cv-scroll">
       <table data-source="programme" data-row-key="sem" aria-label="Programme du bloc hiver">
         <thead><tr><th data-field="sem">Sem.</th><th data-field="debut">Début</th><th data-field="type">Type</th><th data-field="mardi">Mardi</th><th data-field="jeudi">Jeudi</th><th data-field="we">Mercredi</th></tr></thead>

@@ -89,47 +89,47 @@
    "jeudi": "30\"/15\" 2×10 @310 puis 315-320 W",
    "we": "Mer. option : Z2",
    "type": "Travail",
-   "focus": "Dernière semaine chargée avant les vacances : volume SST max + 30\"/15\" à 305-310 W."
+   "focus": "Dernière semaine chargée avant la coupure."
+  },
+  {
+   "sem": "Coupure",
+   "debut": "2026-12-21",
+   "fin": "2027-01-03",
+   "mardi": "—",
+   "jeudi": "—",
+   "we": "Wing, escalade, padel",
+   "type": "Vacances",
+   "focus": "2 semaines sans vélo : décharge du bloc. Perte attendue limitée (quelques %), récupérée en 1-2 semaines."
   },
   {
    "sem": "S5",
-   "debut": "2026-12-21",
-   "fin": "2027-01-03",
-   "mardi": "Lun 21 : Z2 · Mar 22 : sprints 6×10 s",
-   "jeudi": "Vacances",
-   "we": "Escalade, padel, wing",
-   "type": "Vacances",
-   "focus": "Vacances du 23 déc au 3 jan : pas de vélo, sports plaisir. Sert de décharge du bloc."
-  },
-  {
-   "sem": "S6",
    "debut": "2027-01-04",
    "fin": "2027-01-10",
-   "mardi": "O/U 3×12 min (1′@300 / 3′@250 W)",
+   "mardi": "SST 2×15 min @245-250 W",
    "jeudi": "30\"/15\" 2×10 @300-310 W",
    "we": "Mer. option : Z2",
    "type": "Reprise",
-   "focus": "Reprise après 12 jours sans vélo : on remet la machine en route, cibles prudentes."
+   "focus": "Reprise prudente : réactiver sans se blesser ni s'enterrer."
   },
   {
-   "sem": "S7",
+   "sem": "S6",
    "debut": "2027-01-11",
    "fin": "2027-01-17",
-   "mardi": "Seuil 3×12 min @265-275 W",
+   "mardi": "Seuil 3×12 min @260-270 W",
    "jeudi": "30\"/15\" 3×10 @305-315 W",
    "we": "Mer. option : Z2",
    "type": "Travail",
-   "focus": "Dernière grosse semaine avant le test."
+   "focus": "Dernière semaine chargée. Jeudi = l'objectif du bloc : 3×10 à 310 W."
   },
   {
-   "sem": "S8",
+   "sem": "S7",
    "debut": "2027-01-18",
    "fin": "2027-01-24",
-   "mardi": "Activation : 3×1 min @300 W",
+   "mardi": "Activation : 3×1 min @300 W + 2×3 min @270 W",
    "jeudi": "TEST FTP jeudi 21 jan",
    "we": "Repos",
    "type": "Test",
-   "focus": "Affûtage puis test jeudi 21 jan. Départ 285-290 W, viser 300-305 W de moyenne sur 20 min."
+   "focus": "Lundi Z2 40 min, mardi activation, mercredi repos, jeudi test."
   }
  ],
  "plan": [
@@ -279,12 +279,21 @@
    ]
   },
   {
-   "jour": "Lun 21 déc",
+   "jour": "21 déc → 3 jan",
    "date": "2026-12-21",
-   "fin": "2026-12-21",
+   "fin": "2027-01-03",
+   "seance": "Coupure",
+   "duree": "—",
+   "contenu": "Wing, escalade, padel — pas de vélo",
+   "objectif": "Décharge du bloc."
+  },
+  {
+   "jour": "Lun 4 jan",
+   "date": "2027-01-04",
+   "fin": "2027-01-04",
    "seance": "Z2",
-   "duree": "50 min",
-   "contenu": "190-200 W, plafond 200 W",
+   "duree": "45 min",
+   "contenu": "185-200 W, plafond 200 W",
    "objectif": "Base aérobie.",
    "etapes": [
     [
@@ -293,9 +302,9 @@
      "150 → 185 W"
     ],
     [
-     "35 min",
+     "30-35 min",
      "Z2",
-     "190-200 W · cadence 85-95"
+     "185-200 W · cadence 85-95"
     ],
     [
      "5 min",
@@ -309,23 +318,77 @@
    ]
   },
   {
-   "jour": "Mar 22 déc",
-   "date": "2026-12-22",
-   "fin": "2026-12-22",
-   "seance": "Z2 + sprints",
+   "jour": "Mar 5 jan",
+   "date": "2027-01-05",
+   "fin": "2027-01-05",
+   "seance": "Sweet spot",
    "duree": "45 min",
-   "contenu": "Z2 avec 6×10 s sprints",
-   "objectif": "Dernière séance avant les vacances : garder du peps.",
+   "contenu": "2×15 min @245-250 W, 4 min récup",
+   "objectif": "Reprise : remettre du travail au seuil bas sans fatigue.",
    "etapes": [
     [
-     "10 min",
+     "8 min",
      "Échauffement",
-     "150 → 185 W"
+     "150 → 200 W"
     ],
     [
-     "30 min",
-     "Z2 + sprints",
-     "185-195 W, 6×10 s à fond toutes les 5 min"
+     "15 min",
+     "SST 1",
+     "245 W"
+    ],
+    [
+     "4 min",
+     "Récup",
+     "150 W"
+    ],
+    [
+     "15 min",
+     "SST 2",
+     "245-250 W"
+    ],
+    [
+     "3 min",
+     "Retour au calme",
+     "130 W"
+    ]
+   ],
+   "conseils": [
+    "Effort perçu 7/10 max : c'est une reprise."
+   ]
+  },
+  {
+   "jour": "Jeu 7 jan",
+   "date": "2027-01-07",
+   "fin": "2027-01-07",
+   "seance": "30\"/15\"",
+   "duree": "47 min",
+   "contenu": "2×10 × (30 s @300-310 W / 15 s @160 W)",
+   "objectif": "Réactiver la VO2.",
+   "etapes": [
+    [
+     "12 min",
+     "Échauffement",
+     "150 → 200 W + 2×1 min @280 W"
+    ],
+    [
+     "7 min 30",
+     "Série 1",
+     "10 × 30 s @300 W / 15 s @160 W"
+    ],
+    [
+     "5 min",
+     "Récup",
+     "150 W"
+    ],
+    [
+     "7 min 30",
+     "Série 2",
+     "10 × 30 s @305-310 W / 15 s @160 W"
+    ],
+    [
+     "10 min",
+     "Z2",
+     "185 W"
     ],
     [
      "5 min",
@@ -334,17 +397,252 @@
     ]
    ],
    "conseils": [
-    "Sprints assis/debout en alternance."
+    "Mode ERG.",
+    "Si dur après les vacances : série 2 à 300 W."
    ]
   },
   {
-   "jour": "23 déc → 3 jan",
-   "date": "2026-12-23",
-   "fin": "2027-01-03",
-   "seance": "Vacances",
-   "duree": "—",
-   "contenu": "Escalade, padel, wing — pas de vélo",
-   "objectif": "Décharge du bloc."
+   "jour": "Lun 11 jan",
+   "date": "2027-01-11",
+   "fin": "2027-01-11",
+   "seance": "Z2",
+   "duree": "50 min",
+   "contenu": "185-200 W, plafond 200 W",
+   "objectif": "Base aérobie.",
+   "etapes": [
+    [
+     "10 min",
+     "Échauffement",
+     "150 → 185 W"
+    ],
+    [
+     "30-35 min",
+     "Z2",
+     "185-200 W · cadence 85-95"
+    ],
+    [
+     "5 min",
+     "Retour au calme",
+     "140 W"
+    ]
+   ],
+   "conseils": [
+    "Plafond strict 200 W.",
+    "Ventilateur à fond."
+   ]
+  },
+  {
+   "jour": "Mar 12 jan",
+   "date": "2027-01-12",
+   "fin": "2027-01-12",
+   "seance": "Seuil",
+   "duree": "53 min",
+   "contenu": "3×12 min @260-270 W, 3 min récup",
+   "objectif": "Dernière grosse séance seuil avant le test.",
+   "etapes": [
+    [
+     "8 min",
+     "Échauffement",
+     "150 → 200 W + 2×30 s @280 W"
+    ],
+    [
+     "12 min",
+     "Seuil 1",
+     "260 W"
+    ],
+    [
+     "3 min",
+     "Récup",
+     "150 W"
+    ],
+    [
+     "12 min",
+     "Seuil 2",
+     "265 W"
+    ],
+    [
+     "3 min",
+     "Récup",
+     "150 W"
+    ],
+    [
+     "12 min",
+     "Seuil 3",
+     "265-270 W"
+    ],
+    [
+     "3 min",
+     "Retour au calme",
+     "130 W"
+    ]
+   ],
+   "conseils": [
+    "8/10 max sur le bloc 3."
+   ]
+  },
+  {
+   "jour": "Jeu 14 jan",
+   "date": "2027-01-14",
+   "fin": "2027-01-14",
+   "seance": "30\"/15\"",
+   "duree": "55 min",
+   "contenu": "3×10 × (30 s @305-315 W / 15 s @160 W)",
+   "objectif": "L'objectif du bloc : tenir 3 séries de 10 à 310 W.",
+   "etapes": [
+    [
+     "10 min",
+     "Échauffement",
+     "150 → 200 W + 1 min @280 W"
+    ],
+    [
+     "7 min 30",
+     "Série 1",
+     "10 × 30 s @305 W"
+    ],
+    [
+     "4 min",
+     "Récup",
+     "150 W"
+    ],
+    [
+     "7 min 30",
+     "Série 2",
+     "10 × 30 s @310 W"
+    ],
+    [
+     "4 min",
+     "Récup",
+     "150 W"
+    ],
+    [
+     "7 min 30",
+     "Série 3",
+     "10 × 30 s @310-315 W"
+    ],
+    [
+     "5 min",
+     "Retour au calme",
+     "130 W"
+    ]
+   ],
+   "conseils": [
+    "Mode ERG.",
+    "Glucides 30 min avant."
+   ]
+  },
+  {
+   "jour": "Lun 18 jan",
+   "date": "2027-01-18",
+   "fin": "2027-01-18",
+   "seance": "Z2",
+   "duree": "40 min",
+   "contenu": "185-200 W, plafond 200 W",
+   "objectif": "Base aérobie.",
+   "etapes": [
+    [
+     "10 min",
+     "Échauffement",
+     "150 → 185 W"
+    ],
+    [
+     "30-35 min",
+     "Z2",
+     "185-200 W · cadence 85-95"
+    ],
+    [
+     "5 min",
+     "Retour au calme",
+     "140 W"
+    ]
+   ],
+   "conseils": [
+    "Plafond strict 200 W.",
+    "Ventilateur à fond."
+   ]
+  },
+  {
+   "jour": "Mar 19 jan",
+   "date": "2027-01-19",
+   "fin": "2027-01-19",
+   "seance": "Activation",
+   "duree": "40 min",
+   "contenu": "3×1 min @300 W + 2×3 min @270 W",
+   "objectif": "Ouvrir les jambes sans fatigue avant le test.",
+   "etapes": [
+    [
+     "12 min",
+     "Échauffement",
+     "150 → 200 W"
+    ],
+    [
+     "3 × 1 min",
+     "Activation",
+     "300 W, 2 min récup"
+    ],
+    [
+     "2 × 3 min",
+     "Seuil",
+     "270 W, 3 min récup"
+    ],
+    [
+     "8 min",
+     "Retour au calme",
+     "130 W"
+    ]
+   ],
+   "conseils": [
+    "Pas plus. Repos mercredi."
+   ]
+  },
+  {
+   "jour": "Jeu 21 jan",
+   "date": "2027-01-21",
+   "fin": "2027-01-21",
+   "seance": "TEST FTP",
+   "duree": "45 min",
+   "contenu": "20 min all-out, départ 290 W",
+   "objectif": "Mesurer la FTP : viser 300-305 W de moyenne → FTP 285-290 W.",
+   "etapes": [
+    [
+     "10 min",
+     "Échauffement",
+     "150 → 200 W"
+    ],
+    [
+     "5 min",
+     "Ouverture",
+     "5 min @250 W"
+    ],
+    [
+     "5 min",
+     "Récup",
+     "150 W"
+    ],
+    [
+     "5 min",
+     "Test 0-5",
+     "290 W"
+    ],
+    [
+     "10 min",
+     "Test 5-15",
+     "295-300 W selon sensations"
+    ],
+    [
+     "5 min",
+     "Test 15-20",
+     "Tout ce qui reste — accélère seulement dans les 3 dernières min"
+    ],
+    [
+     "5 min",
+     "Retour au calme",
+     "130 W"
+    ]
+   ],
+   "conseils": [
+    "ERG OFF, ventilateur à fond, ~250 mg de caféine 45-60 min avant.",
+    "Pas de sprint avant les 2 dernières minutes."
+   ]
   }
  ],
  "seances": [
@@ -555,7 +853,7 @@
    "id": "ftp",
    "date": "2027-01-21",
    "nom": "Test FTP",
-   "sous": "Viser 290 W · 3,58 W/kg",
+   "sous": "Viser 285-290 W · ~3,5 W/kg",
    "lieu": "Home-trainer",
    "prio": false,
    "statut": "confirmé"
@@ -575,25 +873,25 @@
    "nom": "Bloc hiver",
    "debut": "2026-11-23",
    "fin": "2027-01-24",
-   "detail": "FTP + VO2 · vacances 23 déc → 3 jan"
+   "detail": "FTP + VO2 · coupure 21 déc → 3 jan · test 21 jan"
   },
   {
    "nom": "Construction",
    "debut": "2027-01-25",
-   "fin": "2027-05-02",
-   "detail": "FTP → 300 W, sorties longues 2h30 → 4h"
+   "fin": "2027-04-25",
+   "detail": "Seuil long + VO2 + sorties longues 2 h → 4 h dès février · tests début mars et mi-avril"
   },
   {
    "nom": "Spécifique",
-   "debut": "2027-05-03",
+   "debut": "2027-04-26",
    "fin": "2027-06-06",
-   "detail": "Blocs longs en côte, sorties 5h D+"
+   "detail": "Montées 2×30 min, sorties 4-5 h avec D+, nutrition 80-90 g/h"
   },
   {
    "nom": "Affûtage",
    "debut": "2027-06-07",
    "fin": "2027-06-19",
-   "detail": "Volume -40 %, intensité gardée"
+   "detail": "Volume -40 à -50 %, intensité gardée"
   }
  ]
 }
