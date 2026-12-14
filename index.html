@@ -44,7 +44,7 @@ data(id){if(calcs[id]){const c=calcs[id];const v=c.fn(...c.inputs.map(i=>RAW[i])
 calc(id,o){calcs[id]=o},onData(fn){fn()},params(){return{}},setParams(){},
 draw(name,fn){draws.push([name,fn])}};
 function run(){draws.forEach(([n,fn])=>document.querySelectorAll('[data-draw="'+n+'"]').forEach(el=>{try{fn(el)}catch(e){console.error(n,e)}}))}
-window.addEventListener('DOMContentLoaded',()=>fetch('data.json?v='+Date.now()).then(r=>r.json()).then(d=>{RAW=d;const m=document.getElementById('maj');if(m&&d.maj)m.textContent=new Date(d.maj+'T12:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});run()}).catch(e=>{document.getElementById('dash-root').insertAdjacentHTML('afterbegin','<p>Impossible de charger les données.</p>')}));let t;window.addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(run,150)});
+window.addEventListener('DOMContentLoaded',()=>fetch('data.json?v='+Date.now()).then(r=>r.json()).then(d=>{RAW=d;try{window.cvFill&&window.cvFill(d)}catch(e){console.error(e)}const m=document.getElementById('maj');if(m&&d.maj)m.textContent=new Date(d.maj+'T12:00').toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});run()}).catch(e=>{document.getElementById('dash-root').insertAdjacentHTML('afterbegin','<p>Impossible de charger les données.</p>')}));let t;window.addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(run,150)});
 })();
 </script><style>
 :root,:root:not([x]){--color-fg:#eef1f4;--color-fg-muted:#8b95a1;--color-bg:#0b0d10;--color-panel:#14181d;--color-border-line:#232a32;--color-ok:#3ddc84;--color-warn:#ffb020;--color-bad:#ff5a4e;--accent:#ffb020;
@@ -193,7 +193,40 @@ html,body{background:#0b0d10}
 .cv-goal.is-off{opacity:.55;border-style:dashed}.cv-goal.is-off .gj{color:var(--color-fg-muted)}
 .cv-goal .gs{font-size:10px;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--color-fg-muted);border-radius:999px;padding:2px 8px;color:var(--color-fg-muted);white-space:nowrap}
 @media (prefers-reduced-motion:no-preference){.cv-race .rnow{animation:cvpulse 2s ease-in-out infinite}@keyframes cvpulse{50%{box-shadow:0 0 0 2px #0b0d10,0 0 10px 2px rgba(255,255,255,.6)}}}
-</style><script>window.CV_BUILD='1796895841';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script></head><body><div id="dash-root">
+</style><script>window.CV_BUILD='1797247402';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script><script>
+window.cvFill = function (d) {
+  // Si le plan détaillé ne couvre pas la semaine en cours, on le construit depuis le programme du bloc.
+  const iso = (x) => x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0');
+  const now = new Date(); const today = iso(now);
+  const plan = d.plan || []; const prog = d.programme || [];
+  const covers = (t) => plan.some((p) => t >= p.date && t <= (p.fin || p.date));
+  const mon = new Date(now); mon.setDate(now.getDate() - ((now.getDay() + 6) % 7));
+  const days = [0, 1, 2, 3].map((k) => { const x = new Date(mon); x.setDate(mon.getDate() + k); return x; });
+  const nextMon = new Date(mon); nextMon.setDate(mon.getDate() + 7);
+  const weeks = [days, [0, 1, 2, 3].map((k) => { const x = new Date(nextMon); x.setDate(nextMon.getDate() + k); return x; })];
+  const fmt = (x) => x.toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short' }).replace('.', '');
+  let added = 0;
+  weeks.forEach((wk) => {
+    wk.forEach((x, k) => {
+      const t = iso(x);
+      if (covers(t)) return;
+      const w = prog.find((r) => t >= r.debut && t <= r.fin);
+      if (!w || w.type === 'Vacances') return;
+      let row = null;
+      if (k === 0) row = { seance: 'Z2', duree: '50 min', contenu: '190-200 W, plafond 200 W' };
+      if (k === 1) row = { seance: w.mardi.split(' ')[0], duree: '45-55 min', contenu: w.mardi };
+      if (k === 2) row = { seance: 'Z2 (option)', duree: '50-75 min', contenu: '185-200 W si dispo' };
+      if (k === 3) row = { seance: w.jeudi.split(' ')[0], duree: '45-55 min', contenu: w.jeudi };
+      if (!row) return;
+      plan.push(Object.assign({ jour: fmt(x), date: t, fin: t, auto: true, objectif: 'Séance tirée du programme du bloc (' + w.sem + ') — détail à venir.' }, row));
+      added++;
+    });
+  });
+  plan.sort((a, b) => a.date.localeCompare(b.date));
+  d.plan = plan; d._auto = added;
+};
+</script>
+</head><body><div id="dash-root">
 <style>
 .cv { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
 .cv h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
@@ -484,7 +517,12 @@ dash.draw('ftp-chart', (el) => {
     const d = dash.data('plan');
     tb.replaceChildren();
     if (d.status !== 'ok') return;
-    d.data.forEach((r) => {
+    const _n = new Date(); const _m = new Date(_n); _m.setHours(0,0,0,0); _m.setDate(_n.getDate() - ((_n.getDay() + 6) % 7));
+    const _i = (x) => x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0');
+    const _a = _i(_m), _e = new Date(_m); _e.setDate(_m.getDate() + 6); const _b = _i(_e);
+    let rows = d.data.filter((r) => (r.fin || r.date) >= _a && r.date <= _b);
+    if (!rows.length) rows = d.data.filter((r) => (r.fin || r.date) >= _a).slice(0, 4);
+    rows.forEach((r) => {
       const tr = document.createElement('tr');
       [r.jour, r.seance, r.duree, r.contenu].forEach((c) => { const td = document.createElement('td'); td.textContent = c; tr.append(td); });
       if (r.etapes) { tr.classList.add('tap'); const td = document.createElement('td'); td.className = 'cv-more'; window.cvDetail(td, r); tr.append(td); }
@@ -565,7 +603,7 @@ dash.draw('today', (el) => {
   } else if (plan) {
     const c = card('', 'Séance du jour · ' + lbl, plan.seance + ' · ' + plan.duree, plan.contenu);
     detail(c, plan);
-    mk('div', 'tg', 'VFC du matin : < 50 repos · 50-54 Z2 seulement · ≥ 55 séance prévue', c);
+    if (plan.etapes || plan.auto) mk('div', 'tg', 'VFC du matin : < 50 repos · 50-54 Z2 seulement · ≥ 55 séance prévue', c);
   } else {
     card('is-rest', 'Séance du jour · ' + lbl, 'Repos');
   }

@@ -85,7 +85,7 @@
    "sem": "S4",
    "debut": "2026-12-14",
    "fin": "2026-12-20",
-   "mardi": "SST 3×15 min @245-255 W",
+   "mardi": "SST 2×20 min @245-255 W",
    "jeudi": "30\"/15\" 2×10 @310 puis 315-320 W",
    "we": "Mer. option : Z2",
    "type": "Travail",
@@ -134,13 +134,13 @@
  ],
  "plan": [
   {
-   "jour": "Lun 7 déc",
-   "date": "2026-12-07",
-   "fin": "2026-12-07",
+   "jour": "Lun 14 déc",
+   "date": "2026-12-14",
+   "fin": "2026-12-14",
    "seance": "Z2",
    "duree": "50 min",
-   "contenu": "190-200 W, FC ≤ 140",
-   "objectif": "Reprise après une semaine de repos partiel — base aérobie.",
+   "contenu": "190-200 W, plafond 200 W",
+   "objectif": "Base aérobie.",
    "etapes": [
     [
      "10 min",
@@ -159,26 +159,87 @@
     ]
    ],
    "conseils": [
-    "Plafond 200 W, même si c'est facile.",
-    "Lance le chrono après 5 min de pédalage (capteur poignet)."
+    "Plafond strict 200 W.",
+    "Ventilateur à fond."
    ]
   },
   {
-   "jour": "Mar 8 déc",
-   "date": "2026-12-08",
-   "fin": "2026-12-08",
-   "seance": "Pas de séance",
-   "duree": "—",
-   "contenu": "Indisponible"
+   "jour": "Mar 15 déc",
+   "date": "2026-12-15",
+   "fin": "2026-12-15",
+   "seance": "Sweet spot",
+   "duree": "56 min",
+   "contenu": "2×20 min @245-255 W, 4 min récup",
+   "objectif": "Volume au seuil bas : 40 min de travail utile, dernière grosse dose avant les vacances.",
+   "etapes": [
+    [
+     "8 min",
+     "Échauffement",
+     "150 → 200 W + 2×30 s @280 W"
+    ],
+    [
+     "20 min",
+     "SST 1",
+     "245-250 W · cadence 88-95"
+    ],
+    [
+     "4 min",
+     "Récup",
+     "150 W"
+    ],
+    [
+     "20 min",
+     "SST 2",
+     "250-255 W"
+    ],
+    [
+     "4 min",
+     "Retour au calme",
+     "130 W"
+    ]
+   ],
+   "conseils": [
+    "Effort perçu 7-8/10 : c'est du sweet spot, pas du seuil.",
+    "Bloc 2 : 5 W au-dessus du bloc 1 si ça passe."
+   ]
   },
   {
-   "jour": "Mer 9 déc",
-   "date": "2026-12-09",
-   "fin": "2026-12-09",
+   "jour": "Mer 16 déc (option)",
+   "date": "2026-12-16",
+   "fin": "2026-12-16",
+   "seance": "Z2 (si dispo)",
+   "duree": "50-75 min",
+   "contenu": "185-200 W",
+   "objectif": "Volume aérobie, sans fatigue pour jeudi.",
+   "etapes": [
+    [
+     "10 min",
+     "Échauffement",
+     "150 → 185 W"
+    ],
+    [
+     "30-60 min",
+     "Z2",
+     "185-200 W"
+    ],
+    [
+     "5 min",
+     "Retour au calme",
+     "140 W"
+    ]
+   ],
+   "conseils": [
+    "Strictement Z2."
+   ]
+  },
+  {
+   "jour": "Jeu 17 déc",
+   "date": "2026-12-17",
+   "fin": "2026-12-17",
    "seance": "30\"/15\"",
    "duree": "47 min",
-   "contenu": "2 séries de 10 × (30 s @300-310 W / 15 s @160 W)",
-   "objectif": "Point faible en priorité, jambes fraîches : accumuler du temps près de VO2max.",
+   "contenu": "2 séries de 10 × (30 s / 15 s @160 W) : 310 W puis 315-320 W",
+   "objectif": "Monter d'un cran après la série à 310-315 W du 9 déc.",
    "etapes": [
     [
      "12 min",
@@ -188,7 +249,7 @@
     [
      "7 min 30",
      "Série 1",
-     "10 × 30 s @300 W / 15 s @160 W"
+     "10 × 30 s @310 W / 15 s @160 W"
     ],
     [
      "5 min",
@@ -198,7 +259,7 @@
     [
      "7 min 30",
      "Série 2",
-     "10 × 30 s @305-310 W / 15 s @160 W"
+     "10 × 30 s @315-320 W / 15 s @160 W"
     ],
     [
      "10 min",
@@ -212,68 +273,78 @@
     ]
    ],
    "conseils": [
-    "Cadence haute 100-110 sur les 30 s.",
-    "Les 15 s sont actives : ne t'arrête pas de pédaler.",
+    "Mode ERG recommandé.",
+    "Cadence 100-110 sur les 30 s.",
     "Glucides 30 min avant."
    ]
   },
   {
-   "jour": "Jeu 10 déc",
-   "date": "2026-12-10",
-   "fin": "2026-12-10",
-   "seance": "Seuil",
-   "duree": "53 min",
-   "contenu": "3×12 min @260-265 W, 3 min récup",
-   "objectif": "Séance complète : 30\"/15\" d'hier bien absorbé et pas de séance mardi.",
+   "jour": "Lun 21 déc",
+   "date": "2026-12-21",
+   "fin": "2026-12-21",
+   "seance": "Z2",
+   "duree": "50 min",
+   "contenu": "190-200 W, plafond 200 W",
+   "objectif": "Base aérobie.",
    "etapes": [
     [
-     "8 min",
+     "10 min",
      "Échauffement",
-     "150 → 200 W + 2×30 s @280 W"
+     "150 → 185 W"
     ],
     [
-     "12 min",
-     "Seuil 1",
-     "260 W · cadence 88-95"
+     "35 min",
+     "Z2",
+     "190-200 W · cadence 85-95"
     ],
     [
-     "3 min",
-     "Récup",
-     "150 W"
+     "5 min",
+     "Retour au calme",
+     "140 W"
+    ]
+   ],
+   "conseils": [
+    "Plafond strict 200 W.",
+    "Ventilateur à fond."
+   ]
+  },
+  {
+   "jour": "Mar 22 déc",
+   "date": "2026-12-22",
+   "fin": "2026-12-22",
+   "seance": "Z2 + sprints",
+   "duree": "45 min",
+   "contenu": "Z2 avec 6×10 s sprints",
+   "objectif": "Dernière séance avant les vacances : garder du peps.",
+   "etapes": [
+    [
+     "10 min",
+     "Échauffement",
+     "150 → 185 W"
     ],
     [
-     "12 min",
-     "Seuil 2",
-     "260-265 W"
+     "30 min",
+     "Z2 + sprints",
+     "185-195 W, 6×10 s à fond toutes les 5 min"
     ],
     [
-     "3 min",
-     "Récup",
-     "150 W"
-    ],
-    [
-     "12 min",
-     "Seuil 3",
-     "260-265 W"
-    ],
-    [
-     "3 min",
+     "5 min",
      "Retour au calme",
      "130 W"
     ]
    ],
    "conseils": [
-    "VFC < 55 ou bloc 1 à 9/10 : arrête-toi à 2 blocs.",
-    "Ventilateur à fond."
+    "Sprints assis/debout en alternance."
    ]
   },
   {
-   "jour": "Ven 11 déc",
-   "date": "2026-12-11",
-   "fin": "2026-12-11",
-   "seance": "Escalade (matin)",
+   "jour": "23 déc → 3 jan",
+   "date": "2026-12-23",
+   "fin": "2027-01-03",
+   "seance": "Vacances",
    "duree": "—",
-   "contenu": "Pas de vélo"
+   "contenu": "Escalade, padel, wing — pas de vélo",
+   "objectif": "Décharge du bloc."
   }
  ],
  "seances": [
@@ -454,7 +525,7 @@
    "note": "FTP 258 W"
   }
  ],
- "maj": "2026-12-07",
+ "maj": "2026-12-14",
  "objectifs": [
   {
    "id": "prov",
