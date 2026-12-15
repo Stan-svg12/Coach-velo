@@ -649,10 +649,10 @@
   {
    "date": "2026-12-15",
    "type": "Sweet spot",
-   "puissance": "2×20 min @245-255 W (prévu)",
-   "fc": "156 (max 193) — suspecte",
+   "puissance": "2×20 min @250 W",
+   "fc": "156 (max 193) — non fiable",
    "tss": 65,
-   "note": "Ressenti agréable mais FC 185-190 sur les blocs = incohérent pour du SST (attendu 158-170). Capteur poignet ou watts plus hauts : à vérifier"
+   "note": "Bloc 1 facile, bloc 2 un peu plus dur, loin de l'extrême. Cible tenue. FC 185-190 = capteur poignet + absence de ventilateur"
   },
   {
    "date": "2026-12-09",
