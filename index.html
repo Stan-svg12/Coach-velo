@@ -193,7 +193,14 @@ html,body{background:#0b0d10}
 .cv-goal.is-off{opacity:.55;border-style:dashed}.cv-goal.is-off .gj{color:var(--color-fg-muted)}
 .cv-goal .gs{font-size:10px;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--color-fg-muted);border-radius:999px;padding:2px 8px;color:var(--color-fg-muted);white-space:nowrap}
 @media (prefers-reduced-motion:no-preference){.cv-race .rnow{animation:cvpulse 2s ease-in-out infinite}@keyframes cvpulse{50%{box-shadow:0 0 0 2px #0b0d10,0 0 10px 2px rgba(255,255,255,.6)}}}
-</style><script>window.CV_BUILD='1797337697';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script><script>
+.cv-race .rpc{border:1px solid var(--color-border-line);border-radius:4px;padding:12px 14px;background:rgba(0,0,0,.25)}
+.cv-race .rpc-h{font-family:'Barlow Condensed',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:14px;color:var(--accent)}
+.cv-race .rpc-t{font-family:'Barlow Condensed',system-ui,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:var(--color-fg-muted);margin:12px 0 6px}
+.cv-race .rseg2{display:flex;flex-direction:column;gap:2px;padding:8px 0 8px 10px;border-left:2px solid var(--color-border-line);margin-bottom:6px}
+.cv-race .rseg2.key{border-left-color:var(--accent)}.cv-race .rseg2.key b{color:var(--accent)}
+.cv-race .rseg2 .m{font-size:12px;color:var(--color-fg-muted)}.cv-race .rseg2 .c{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px}
+.cv-race .rpc-s{font-size:11px;color:var(--color-fg-muted);margin-top:10px;font-style:italic}
+</style><script>window.CV_BUILD='1797404551';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script><script>
 window.cvFill = function (d) {
   // Si le plan détaillé ne couvre pas la semaine en cours, on le construit depuis le programme du bloc.
   const iso = (x) => x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0');
@@ -645,6 +652,20 @@ dash.draw('today', (el) => {
     const weeks = Math.ceil((day(g.date) - new Date()) / (7 * 864e5));
     mk('div', 'rw', weeks + ' semaines d’entraînement restantes', el);
     if (g.stats) { const st = mk('div', 'rst', null, el); g.stats.forEach(([v, l]) => { const b = mk('div', null, null, st); mk('b', null, v, b); mk('span', null, l, b); }); }
+    if (g.parcours) {
+      const P = g.parcours;
+      const box = mk('div', 'rpc tap', null, el);
+      mk('div', 'rpc-h', 'Stats du parcours', box);
+      const m = mk('div', 'cv-more', null, box);
+      const sec = (t) => mk('div', 'rpc-t', t, m);
+      sec('Le parcours');
+      const kv = mk('div', 'kv', null, m); P.global.forEach(([a, b]) => { mk('span', null, a, kv); mk('b', null, b, kv); });
+      sec('Segments et cibles');
+      P.segments.forEach((x) => { const r = mk('div', 'rseg2' + (x.cle ? ' key' : ''), null, m); mk('b', null, x.nom, r); mk('span', 'm', 'km ' + x.km + ' · ' + x.dplus + ' D+ · ' + x.profil, r); mk('span', 'c', x.cible, r); });
+      sec('Ta course projetée');
+      const kv2 = mk('div', 'kv', null, m); P.projection.forEach(([a, b]) => { mk('span', null, a, kv2); mk('b', null, b, kv2); });
+      mk('p', 'rpc-s', P.source, m);
+    }
     // timeline
     if (ph.status === 'ok' && ph.data.length) {
       const t0 = day(ph.data[0].debut), t1 = day(g.date), span = t1 - t0;

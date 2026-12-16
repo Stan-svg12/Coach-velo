@@ -868,7 +868,93 @@
     ]
    ],
    "prio": true,
-   "statut": "confirmé"
+   "statut": "confirmé",
+   "parcours": {
+    "source": "Grand parcours 2026 : 166 km, 3 100 m D+, départ 8h00 de Manosque. Tracé 2027 non publié : segments estimés, à recaler sur le GPX officiel.",
+    "global": [
+     [
+      "Distance",
+      "166 km"
+     ],
+     [
+      "Dénivelé +",
+      "~3 100 m"
+     ],
+     [
+      "Point haut",
+      "Montagne de Lure ~1 600-1 826 m"
+     ],
+     [
+      "Départ",
+      "8h00 · Manosque"
+     ],
+     [
+      "Ratio D+/km",
+      "~19 m/km (montagne)"
+     ]
+    ],
+    "segments": [
+     {
+      "nom": "Manosque → Forcalquier",
+      "km": "~0-45",
+      "dplus": "~600 m",
+      "profil": "Vallonné",
+      "cible": "Z2 haute · 200-220 W · rester dans les roues"
+     },
+     {
+      "nom": "Forcalquier → St-Étienne-les-Orgues",
+      "km": "~45-60",
+      "dplus": "~300 m",
+      "profil": "Faux-plat montant",
+      "cible": "≤ 220 W · manger avant la montée"
+     },
+     {
+      "nom": "Montée de la Lure",
+      "km": "~60-78",
+      "dplus": "~1 100 m",
+      "profil": "~18 km à ~6,5 %",
+      "cible": "240-255 W (80-85 % FTP) · cadence 80+",
+      "cle": true
+     },
+     {
+      "nom": "Descente + retour",
+      "km": "~78-166",
+      "dplus": "~1 100 m",
+      "profil": "Vallonné, bosses courtes",
+      "cible": "Z2-Z3 · ne pas dépasser 300 W dans les bosses"
+     }
+    ],
+    "projection": [
+     [
+      "Temps total",
+      "5h45 – 6h30"
+     ],
+     [
+      "Vitesse moyenne",
+      "26-29 km/h"
+     ],
+     [
+      "Lure",
+      "68-78 min"
+     ],
+     [
+      "Puissance moyenne",
+      "~190 W (NP ~215 W)"
+     ],
+     [
+      "Énergie",
+      "~4 000-4 400 kcal"
+     ],
+     [
+      "Glucides",
+      "80-90 g/h → ~500 g au total"
+     ],
+     [
+      "Boisson",
+      "600-800 ml/h → 4-5 L (6-8 bidons)"
+     ]
+    ]
+   }
   },
   {
    "id": "ftp",
