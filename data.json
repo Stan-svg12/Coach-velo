@@ -283,8 +283,100 @@
    ]
   },
   {
-   "jour": "21 déc → 3 jan",
+   "jour": "Lun 21 déc",
    "date": "2026-12-21",
+   "fin": "2026-12-21",
+   "seance": "Seuil",
+   "duree": "1h25",
+   "contenu": "2×20 min @250-258 W puis 255-262 W, 5 min récup",
+   "objectif": "Dernière séance clé avant la coupure : 40 min à ~92 % FTP.",
+   "etapes": [
+    [
+     "15 min",
+     "Échauffement",
+     "150 → 210 W + 3×30 s @280 W"
+    ],
+    [
+     "20 min",
+     "Bloc 1",
+     "250-258 W · cadence 90-95"
+    ],
+    [
+     "5 min",
+     "Récup",
+     "140-160 W"
+    ],
+    [
+     "20 min",
+     "Bloc 2",
+     "255-262 W"
+    ],
+    [
+     "15 min",
+     "Z2",
+     "185-195 W"
+    ],
+    [
+     "10 min",
+     "Retour au calme",
+     "130-150 W"
+    ]
+   ],
+   "conseils": [
+    "Bloc 2 : +5 W seulement si bloc 1 ≤ 7/10.",
+    "750 ml/h + électrolytes, 30-40 g glucides/h.",
+    "Sans ventilateur : les watts font foi, pas la FC."
+   ]
+  },
+  {
+   "jour": "Mar 22 déc",
+   "date": "2026-12-22",
+   "fin": "2026-12-22",
+   "seance": "Endurance longue",
+   "duree": "2h",
+   "contenu": "80 min Z2 185-200 W + 2×8 min @245-250 W en fin",
+   "objectif": "Durabilité : tenir le seuil après 1h30 de selle.",
+   "etapes": [
+    [
+     "10 min",
+     "Échauffement",
+     "150 → 185 W"
+    ],
+    [
+     "80 min",
+     "Z2",
+     "185-200 W"
+    ],
+    [
+     "8 min",
+     "Bloc 1",
+     "245-250 W"
+    ],
+    [
+     "4 min",
+     "Récup",
+     "140-160 W"
+    ],
+    [
+     "8 min",
+     "Bloc 2",
+     "245-250 W"
+    ],
+    [
+     "10 min",
+     "Retour au calme",
+     "130-150 W"
+    ]
+   ],
+   "conseils": [
+    "Plafond 200 W en Z2, même si facile.",
+    "FC > 175 en Z2 = chaleur : baisser à 180 W.",
+    "750 ml/h + électrolytes, 60 g glucides/h."
+   ]
+  },
+  {
+   "jour": "23 déc → 3 jan",
+   "date": "2026-12-23",
    "fin": "2027-01-03",
    "seance": "Coupure",
    "duree": "—",
@@ -844,7 +936,7 @@
    "note": "FTP 258 W"
   }
  ],
- "maj": "2026-12-15",
+ "maj": "2026-12-21",
  "objectifs": [
   {
    "id": "prov",
