@@ -200,7 +200,7 @@ html,body{background:#0b0d10}
 .cv-race .rseg2.key{border-left-color:var(--accent)}.cv-race .rseg2.key b{color:var(--accent)}
 .cv-race .rseg2 .m{font-size:12px;color:var(--color-fg-muted)}.cv-race .rseg2 .c{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px}
 .cv-race .rpc-s{font-size:11px;color:var(--color-fg-muted);margin-top:10px;font-style:italic}
-</style><script>window.CV_BUILD='1797843735';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script><script>
+</style><script>window.CV_BUILD='1797844107';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script><script>
 window.cvFill = function (d) {
   // Si le plan détaillé ne couvre pas la semaine en cours, on le construit depuis le programme du bloc.
   const iso = (x) => x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0');
@@ -575,9 +575,78 @@ dash.draw('ftp-chart', (el) => {
 })();
 </script>
 <script>
+window.cvProfile = (r) => {
+  const NS = 'http://www.w3.org/2000/svg';
+  const tests = ((window.dash && dash.data('ftp').data) || []).filter((f) => f.kind === 'test' && f.date <= r.date);
+  const FTP = tests.length ? tests[tests.length - 1].ftp : 279;
+  const num = (t) => (t.match(/\d+/g) || []).map(Number);
+  const durSec = (t) => {
+    let m = t.match(/(\d+)\s*h\s*(\d+)?/); if (m) return (+m[1] * 60 + (+m[2] || 0)) * 60;
+    m = t.match(/(\d+)\s*-\s*(\d+)\s*min/); if (m) return (+m[1] + +m[2]) / 2 * 60;
+    m = t.match(/(\d+)\s*min(?:\s*(\d+))?/); if (m) return +m[1] * 60 + (+m[2] || 0);
+    return null;
+  };
+  const segs = []; let last = Math.round(FTP * 0.6);
+  for (const [d, , c] of r.etapes) {
+    const cib = String(c || '');
+    const rep = String(d).match(/(\d+)\s*[×x]\s*(\d+)\s*min/);
+    if (rep) {
+      const w = num(cib.split(',')[0])[0] || last; const rr = cib.match(/(\d+)\s*min\s*r[ée]cup/);
+      for (let i = 0; i < +rep[1]; i++) { segs.push([+rep[2] * 60, w, w, 1]); if (rr) segs.push([+rr[1] * 60, Math.round(FTP * 0.54), Math.round(FTP * 0.54), 1]); }
+      last = w; continue;
+    }
+    const sec = durSec(String(d)); if (!sec) continue;
+    const iv = cib.match(/(\d+)\s*[×x]\s*(\d+)\s*s\s*@\s*(\d+)(?:\s*-\s*(\d+))?\s*W(?:\s*\/\s*(\d+)\s*s\s*@\s*(\d+)\s*W)?/);
+    if (iv && !cib.includes('→')) {
+      const n = +iv[1], on = +iv[2], w = iv[4] ? (+iv[3] + +iv[4]) / 2 : +iv[3];
+      const off = iv[5] ? +iv[5] : Math.max(0, sec / n - on), rw = iv[6] ? +iv[6] : Math.round(FTP * 0.57);
+      for (let i = 0; i < n; i++) { segs.push([on, w, w, 1]); if (off) segs.push([off, rw, rw, 1]); }
+      last = w; continue;
+    }
+    const base = cib.split(/[+·,]/)[0];
+    const ra = base.match(/(\d+)\s*→\s*(\d+)/);
+    if (ra) { segs.push([sec, +ra[1], +ra[2], 0]); last = +ra[2]; continue; }
+    const rg = base.match(/(\d+)\s*-\s*(\d+)\s*W/) || base.match(/@?\s*(\d+)\s*W/);
+    if (rg) { const lo = +rg[1], hi = rg[2] ? +rg[2] : lo; segs.push([sec, lo, hi, 1]); last = hi; continue; }
+    segs.push([sec, last, last, 1]);
+  }
+  if (!segs.length) return null;
+  const Z = [[0.55, '#5b6673'], [0.76, '#4aa3ff'], [0.91, '#3ddc84'], [1.06, '#ffb020'], [1.21, '#ff5a4e'], [9, '#b37cff']];
+  const col = (w) => Z.find((z) => w / FTP < z[0])[1];
+  const tot = segs.reduce((a, s) => a + s[0], 0);
+  const maxW = Math.max(FTP * 1.2, ...segs.map((s) => s[2] * 1.08));
+  const W = 600, H = 130, T = 16, y = (w) => T + H - (w / maxW) * H;
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H + T + 18}`); svg.setAttribute('class', 'cv-profile'); svg.setAttribute('role', 'img');
+  svg.setAttribute('aria-label', 'Profil de puissance de la séance, ' + Math.round(tot / 60) + ' min');
+  const el = (tag, at, txt) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; svg.append(e); return e; };
+  let x = 0;
+  segs.forEach(([sec, w0, w1, band]) => {
+    const w = sec / tot * W, gap = w > 3 ? 1.5 : 0.4, mid = (w0 + w1) / 2;
+    if (band) el('rect', { x, y: y(w1), width: Math.max(0.5, w - gap), height: T + H - y(w1), fill: col(mid) });
+    else el('polygon', { points: `${x},${T + H} ${x},${y(w0)} ${x + w - gap},${y(w1)} ${x + w - gap},${T + H}`, fill: col(mid) });
+    if (band && sec / tot > 0.1) el('text', { x: x + w / 2, y: y(w1) - 4, 'text-anchor': 'middle', class: 'pv' }, w0 === w1 ? `${w0}` : `${w0}-${w1}`);
+    x += w;
+  });
+  el('line', { x1: 0, x2: W, y1: y(FTP), y2: y(FTP), class: 'pf' });
+  el('text', { x: W - 2, y: y(FTP) - 4, 'text-anchor': 'end', class: 'pl' }, 'FTP ' + FTP + ' W');
+  const step = tot > 5400 ? 1800 : tot > 2700 ? 900 : 600;
+  for (let t = 0; t <= tot - step * 0.35; t += step) el('text', { x: t / tot * W, y: T + H + 14, 'text-anchor': t === 0 ? 'start' : 'middle', class: 'pt' }, Math.round(t / 60) + "'");
+  el('text', { x: W, y: T + H + 14, 'text-anchor': 'end', class: 'pt' }, Math.round(tot / 60) + "'");
+  return svg;
+};
+</script>
+<style>
+.cv-profile{display:block;width:100%;height:auto;margin:10px 0 4px}
+.cv-profile .pv{font:500 11px 'JetBrains Mono',ui-monospace,monospace;fill:var(--color-fg)}
+.cv-profile .pt,.cv-profile .pl{font:400 11px 'Barlow',system-ui,sans-serif;fill:var(--color-fg-muted)}
+.cv-profile .pf{stroke:var(--color-fg);stroke-dasharray:4 4;opacity:.45}
+</style>
+<script>
 window.cvDetail = (box, r) => {
   const mk = (tag, cls, txt, parent) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; parent.append(e); return e; };
   if (r.objectif) mk('div', 'tn', r.objectif, box);
+  if (r.etapes && window.cvProfile) { try { const p = window.cvProfile(r); if (p) box.append(p); } catch (e) { console.error(e); } }
   if (r.etapes) { const t = mk('div', 'cv-steps', null, box); r.etapes.forEach(([a, b, c]) => { const row = mk('div', 'st', null, t); mk('span', 'sd', a, row); mk('span', 'sl', b, row); mk('span', 'sc', c, row); }); }
   if (r.conseils) { const ul = mk('ul', 'cv-tips', null, box); r.conseils.forEach((c) => mk('li', null, c, ul)); }
 };
@@ -597,6 +666,7 @@ dash.draw('today', (el) => {
   const next = rows.find((r) => r.date > iso && r !== plan);
   const detail = (box, r) => {
     if (r.objectif) mk('div', 'tn', r.objectif, box);
+    if (r.etapes && window.cvProfile) { try { const p = window.cvProfile(r); if (p) box.append(p); } catch (e) { console.error(e); } }
     if (r.etapes) {
       const t = mk('div', 'cv-steps', null, box);
       r.etapes.forEach(([dur, lab, cib]) => { const row = mk('div', 'st', null, t); mk('span', 'sd', dur, row); mk('span', 'sl', lab, row); mk('span', 'sc', cib, row); });
