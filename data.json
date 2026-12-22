@@ -708,9 +708,9 @@
   {
    "date": "2026-12-21",
    "type": "Z2",
-   "puissance": "15 min échauffement + 40 min Z2",
+   "puissance": "1h30 en Z2",
    "fc": "—",
-   "tss": 40,
+   "tss": 65,
    "note": "Z2 à la place du seuil prévu ; seuil 2×20 décalé au 22 déc."
   },
   {
@@ -898,7 +898,7 @@
    "note": "FTP 258 W"
   }
  ],
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "objectifs": [
   {
    "id": "prov",
