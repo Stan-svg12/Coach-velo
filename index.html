@@ -200,7 +200,7 @@ html,body{background:#0b0d10}
 .cv-race .rseg2.key{border-left-color:var(--accent)}.cv-race .rseg2.key b{color:var(--accent)}
 .cv-race .rseg2 .m{font-size:12px;color:var(--color-fg-muted)}.cv-race .rseg2 .c{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px}
 .cv-race .rpc-s{font-size:11px;color:var(--color-fg-muted);margin-top:10px;font-style:italic}
-</style><script>window.CV_BUILD='1797930830';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script><script>
+</style><script>window.CV_BUILD='1798120038';fetch('version.txt?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{t=t&&t.trim();if(t&&t!==window.CV_BUILD&&!location.search.includes('v='+t))location.replace(location.pathname+'?v='+t);}).catch(()=>{});</script><script>
 window.cvFill = function (d) {
   // Si le plan détaillé ne couvre pas la semaine en cours, on le construit depuis le programme du bloc.
   const iso = (x) => x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0');
@@ -680,7 +680,7 @@ dash.draw('today', (el) => {
   } else if (plan) {
     const c = card('', 'Séance du jour · ' + lbl, plan.seance + ' · ' + plan.duree, plan.contenu);
     detail(c, plan);
-    if (plan.etapes || plan.auto) mk('div', 'tg', 'VFC du matin : < 50 repos · 50-54 Z2 seulement · ≥ 55 séance prévue', c);
+    if (plan.etapes || plan.auto) mk('div', 'tg', 'Feu vert : VFC 7 j ≥ 40 ms et FC repos ≤ 59 · un signal rouge → Z2 seulement · deux → repos', c);
   } else {
     card('is-rest', 'Séance du jour · ' + lbl, 'Repos');
   }

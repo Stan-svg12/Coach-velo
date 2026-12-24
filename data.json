@@ -706,6 +706,14 @@
  ],
  "seances": [
   {
+   "date": "2026-12-22",
+   "type": "Seuil (prévu 2×20)",
+   "puissance": "33 min enregistrées",
+   "fc": "152 (max 178)",
+   "tss": 74,
+   "note": "Séance plus courte que prévu (1h25) d'après Garmin — à confirmer"
+  },
+  {
    "date": "2026-12-21",
    "type": "Z2",
    "puissance": "1h30 en Z2",
@@ -898,7 +906,7 @@
    "note": "FTP 258 W"
   }
  ],
- "maj": "2026-12-22",
+ "maj": "2026-12-24",
  "objectifs": [
   {
    "id": "prov",
